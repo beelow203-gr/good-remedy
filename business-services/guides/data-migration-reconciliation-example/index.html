@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Migration Reconciliation: A Worked Example | Good Remedy</title>
+  <meta name="description" content="Learn why matching row counts is not enough. See a fictional source-to-target reconciliation with duplicate, held, field and relationship exceptions.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#071720">
+  <link rel="canonical" href="https://grmove.com/business-services/guides/data-migration-reconciliation-example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Good Remedy">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://grmove.com/business-services/guides/data-migration-reconciliation-example/">
+  <meta property="og:title" content="Data Migration Reconciliation: A Worked Example | Good Remedy">
+  <meta property="og:description" content="Learn why matching row counts is not enough. See a fictional source-to-target reconciliation with duplicate, held, field and relationship exceptions.">
+  <meta property="og:image" content="https://grmove.com/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Good Remedy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Data Migration Reconciliation: A Worked Example | Good Remedy">
+  <meta name="twitter:description" content="Learn why matching row counts is not enough. See a fictional source-to-target reconciliation with duplicate, held, field and relationship exceptions.">
+  <meta name="twitter:image" content="https://grmove.com/assets/og-card.png">
+  <link rel="icon" href="/assets/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/assets/operations.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://grmove.com/#organization","name":"Good Remedy","url":"https://grmove.com/","email":"hello@grmove.com","telephone":"+19175545582"},{"@type":"Article","headline":"How do you know the right data actually arrived?","description":"Learn why matching row counts is not enough. See a fictional source-to-target reconciliation with duplicate, held, field and relationship exceptions.","author":{"@id":"https://grmove.com/#organization"},"publisher":{"@id":"https://grmove.com/#organization"},"mainEntityOfPage":"https://grmove.com/business-services/guides/data-migration-reconciliation-example/"}]}</script>
+<style>
+.example-banner{margin:0 0 28px;padding:16px 20px;border:1px solid #d8c27a;border-left:4px solid #665313;border-radius:12px;background:#fbf5e1;color:var(--ink);font-weight:700}
+.example-table caption{caption-side:top;text-align:left;padding:0 0 6px;color:#665313;font-size:.75rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+.example-table td:first-child{color:var(--ink);font-weight:700}
+.example-block{margin:0 0 28px}
+@media (max-width:700px){.example-table thead{position:absolute;left:-10000px}.example-table,.example-table tbody,.example-table tr,.example-table td{display:block;width:100%}
+.example-table tr{border-top:1px solid var(--line);padding:10px 0}.example-table td{border:0;padding:4px 0}
+.example-table td::before{content:attr(data-label);display:block;color:var(--ink);font-size:.72rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="shell nav-shell">
+    <a class="brand" href="/" aria-label="Good Remedy home"><img class="brand-mark" src="/assets/gr-logo.png" alt="" aria-hidden="true"><span class="brand-name">Good Remedy</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button><span class="sr-only">Open navigation</span><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <a href="/platform/">Platform</a>
+      <a href="/#capabilities">Capabilities</a>
+      <a href="/transformation-implementation/">Pilot</a>
+      <a href="/partners/">Partners</a>
+      <a href="/about/">Company</a>
+      <a class="nav-cta" href="/#contact">Start with one operation</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="service-hero">
+  <div class="shell">
+    <div class="breadcrumb"><a href="/">Good Remedy</a><span>/</span><a href="/business-services/guides/">Business service guides</a><span>/</span><span>Data Migration Reconciliation: A Worked Example</span></div>
+    <p class="eyebrow">Illustrative example · Data migration</p>
+    <h1>How do you know the right data actually arrived?</h1>
+    <p class="service-lede">A successful import is not a successful migration. A useful reconciliation accounts for every source record and every approved change or exception, and checks the actual destination. Below is a small fictional CRM example, not a client result.</p>
+    <div class="hero-actions"><a class="button button-primary" href="/?interest=service&amp;work=Data%20migration%20and%20reconciliation&amp;from=/business-services/guides/data-migration-reconciliation-example/#contact">Discuss your migration</a><a class="button button-quiet" href="/business-services/data-migration-cleanup/">See the service</a></div>
+  </div>
+</section>
+<section class="section section-white">
+  <div class="shell service-layout">
+    <aside class="service-aside"><h2>Illustrative example</h2><p>Published by Good Remedy. Reviewed December 2026.</p><p>Everything in this example is fictional. It shows the form of the work, not a client result, and it is not legal, financial or other professional advice.</p><h2>Related</h2><p><a href="/business-services/data-migration-cleanup/">The data migration and reconciliation service</a><br><a href="/business-services/crm-cleanup/">The CRM cleanup service</a><br><a href="/business-services/guides/crm-cleanup-before-migration/">Guide: Clean the CRM before you migrate it</a><br><a href="/business-services/guides/">See all guides</a></p></aside>
+    <div><p class="example-banner" role="note">Illustrative sample only. Every record, name and value on this page is fictional.</p><section class="content-block"><h2>The agreed rules</h2><ul class="plain-list"><li>Preserve source IDs or their mappings</li><li>Map the status “Current” to “Active”</li><li>Preserve opt-outs</li><li>Merge A02 into A01 only, and only after documented approval</li><li>Do not import A04 until its required account identifier is resolved</li></ul></section><section class="content-block"><h2>The source</h2><span class="example-label">Fictional</span><div class="example-block"><table class="example-table"><caption>Source accounts (5)</caption><thead><tr><th scope="col">Account</th><th scope="col">Name</th><th scope="col">Status</th><th scope="col">Opt-out</th><th scope="col">Note</th></tr></thead><tbody><tr><td data-label="Account">A01</td><td data-label="Name">Example North</td><td data-label="Status">Current</td><td data-label="Opt-out">Yes</td><td data-label="Note"></td></tr><tr><td data-label="Account">A02</td><td data-label="Name">Example North</td><td data-label="Status">Current</td><td data-label="Opt-out">Yes</td><td data-label="Note">Duplicate of A01</td></tr><tr><td data-label="Account">A03</td><td data-label="Name">Example South</td><td data-label="Status">Current</td><td data-label="Opt-out">No</td><td data-label="Note"></td></tr><tr><td data-label="Account">A04</td><td data-label="Name">Example West</td><td data-label="Status"></td><td data-label="Opt-out">No</td><td data-label="Note">Identifier missing</td></tr><tr><td data-label="Account">A05</td><td data-label="Name">Example East</td><td data-label="Status">Closed</td><td data-label="Opt-out">No</td><td data-label="Note"></td></tr></tbody></table></div><div class="example-block"><table class="example-table"><caption>Source contacts (3)</caption><thead><tr><th scope="col">Contact</th><th scope="col">Attached to</th></tr></thead><tbody><tr><td data-label="Contact">C01</td><td data-label="Attached to">A01</td></tr><tr><td data-label="Contact">C02</td><td data-label="Attached to">A02</td></tr><tr><td data-label="Contact">C03</td><td data-label="Attached to">A03</td></tr></tbody></table></div></section><section class="content-block"><h2>What should arrive</h2><span class="example-label">Fictional</span><p>Three accounts: 5 source accounts, less 1 approved duplicate merge, less 1 held record.</p><div class="example-block"><table class="example-table"><caption>Expected accounts</caption><thead><tr><th scope="col">Target</th><th scope="col">From</th><th scope="col">Status</th><th scope="col">Opt-out</th></tr></thead><tbody><tr><td data-label="Target">T01</td><td data-label="From">A01 + A02 (approved merge)</td><td data-label="Status">Active</td><td data-label="Opt-out">Yes</td></tr><tr><td data-label="Target">T03</td><td data-label="From">A03</td><td data-label="Status">Active</td><td data-label="Opt-out">No</td></tr><tr><td data-label="Target">T05</td><td data-label="From">A05</td><td data-label="Status">Closed</td><td data-label="Opt-out">No</td></tr><tr><td data-label="Target">—</td><td data-label="From">A04</td><td data-label="Status">Held, not imported</td><td data-label="Opt-out">—</td></tr></tbody></table></div><div class="example-block"><table class="example-table"><caption>Expected relationships</caption><thead><tr><th scope="col">Contact</th><th scope="col">Expected parent</th></tr></thead><tbody><tr><td data-label="Contact">C01</td><td data-label="Expected parent">T01</td></tr><tr><td data-label="Contact">C02</td><td data-label="Expected parent">T01</td></tr><tr><td data-label="Contact">C03</td><td data-label="Expected parent">T03</td></tr></tbody></table></div></section><section class="content-block"><h2>The first pass: counts match, the data does not</h2><span class="example-label">Fictional</span><div class="example-block"><table class="example-table"><caption>First-pass reconciliation (original observation, kept)</caption><thead><tr><th scope="col">Check</th><th scope="col">Expected</th><th scope="col">Observed</th><th scope="col">Disposition</th></tr></thead><tbody><tr><td data-label="Check">Account count</td><td data-label="Expected">3</td><td data-label="Observed">3</td><td data-label="Disposition">Count matches</td></tr><tr><td data-label="Check">Source dispositions</td><td data-label="Expected">A01 and A02 to T01; A03 to T03; A05 to T05; A04 held</td><td data-label="Observed">As expected</td><td data-label="Disposition">Accounted for</td></tr><tr><td data-label="Check">Contact count</td><td data-label="Expected">3</td><td data-label="Observed">3</td><td data-label="Disposition">Count matches</td></tr><tr><td data-label="Check">T01 opt-out</td><td data-label="Expected">Yes</td><td data-label="Observed">No</td><td data-label="Disposition">Exception E1</td></tr><tr><td data-label="Check">C02 parent</td><td data-label="Expected">T01</td><td data-label="Observed">T03</td><td data-label="Disposition">Exception E2</td></tr><tr><td data-label="Check">A04</td><td data-label="Expected">Held, not imported</td><td data-label="Observed">Held</td><td data-label="Disposition">Unresolved source exception E3</td></tr></tbody></table></div><p>Both counts match, yet the first pass fails the value and relationship checks. On this evidence, no production cutover and no contact with any downstream record is authorized.</p></section><section class="content-block"><h2>Correction and recheck</h2><span class="example-label">Fictional</span><p>An authorized correction restores T01&#x27;s opt-out to Yes and C02&#x27;s parent to T01. The exact target is then read back again.</p><div class="example-block"><table class="example-table"><caption>Corrected readback (fictional)</caption><thead><tr><th scope="col">Check</th><th scope="col">Expected</th><th scope="col">Observed after correction</th><th scope="col">Disposition</th></tr></thead><tbody><tr><td data-label="Check">Accounts</td><td data-label="Expected">3</td><td data-label="Observed after correction">3</td><td data-label="Disposition">Matches</td></tr><tr><td data-label="Check">Contacts</td><td data-label="Expected">3</td><td data-label="Observed after correction">3</td><td data-label="Disposition">Matches</td></tr><tr><td data-label="Check">IDs, status and opt-outs</td><td data-label="Expected">As expected</td><td data-label="Observed after correction">As expected</td><td data-label="Disposition">E1 resolved</td></tr><tr><td data-label="Check">Relationships</td><td data-label="Expected">C01 and C02 to T01; C03 to T03</td><td data-label="Observed after correction">As expected</td><td data-label="Disposition">E2 resolved</td></tr><tr><td data-label="Check">A04</td><td data-label="Expected">Held</td><td data-label="Observed after correction">Held</td><td data-label="Disposition">E3 open, pending approved source data</td></tr></tbody></table></div><p>The original failed observation stays in the record. Passing these checks does not verify every field, or any future migration. Owner acceptance of the scope and exceptions, and the decision to cut over, are separate from the test result. Nothing here suggests that an opt-out may be removed or a contact recontacted.</p></section><section class="content-block"><h2>What a reconciliation package contains</h2><ul class="plain-list"><li>A preserved, authorized snapshot of the source</li><li>The field mapping and approved transformation rules</li><li>One disposition for every source record</li><li>Expected destination IDs and counts</li><li>The actual readback, with critical-value and relationship checks</li><li>An exception register and change log</li><li>A recovery plan, and sign-off</li></ul><p>In this example the count was necessary evidence, but not sufficient.</p></section><p class="readiness-note" style="color:var(--slate);font-size:.9rem">Background reading, as technical examples only (not a claim of any implemented integration): <a href="https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration/workflow-complex-data-migration" rel="noopener">Microsoft&#x27;s suggested workflow for a complex data migration</a>, and <a href="https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Validating.html" rel="noopener">AWS Database Migration Service data validation</a>.</p></div>
+  </div>
+</section>
+<section class="service-footer-cta">
+  <div class="shell"><p class="eyebrow">Data migration</p><h2>Check the migration, not just the import.</h2><p>Good Remedy prepares the mappings, tests a bounded batch and verifies the agreed result, keeping the original records and every exception. No live cutover happens before the appropriate approval. Scope and price are agreed after reviewing a sample. Please do not send records through the inquiry form.</p><a class="button button-primary" href="/?interest=service&amp;work=Data%20migration%20and%20reconciliation&amp;from=/business-services/guides/data-migration-reconciliation-example/#contact">Discuss your migration</a></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><a class="brand footer-brand" href="/"><img class="brand-mark" src="/assets/gr-logo.png" alt="" aria-hidden="true"><span class="brand-name">Good Remedy</span></a><p>The operating layer for business AI.</p></div>
+    <div class="footer-links"><a href="/platform/">Platform</a><a href="/transformation-implementation/">Pilot</a><a href="/ai-workflow-repair/">Workflow repair</a><a href="/ai-work-review/">Work review</a><a href="/business-services/">Business services</a><a href="/guides/">Guides</a><a href="/partners/">Partners</a><a href="/how-it-works/">How it works</a><a href="/about/">Company</a><a href="/privacy/">Privacy</a></div>
+    <div class="footer-contact"><a href="mailto:hello@grmove.com">hello@grmove.com</a><a href="tel:+19175545582">(917) 554 5582</a><span>New Jersey, United States</span></div>
+  </div>
+  <div class="shell legal-row"><span>&copy; <span data-year></span> Good Remedy. All rights reserved.</span><span>Good Remedy does not provide legal, medical, regulatory, financial, or other professional approval.</span></div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

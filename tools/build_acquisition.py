@@ -174,6 +174,8 @@ def service_page(slug):
              + (f'<br><a href="/business-services/guides/{guide}/">Guide: {e(C["service_guides"][guide]["h1"])}</a>' if guide else "")
              + "".join(f'<br><a href="/business-services/guides/{k}/">Free tool: {e(t["title"])}</a>'
                        for k, t in C.get("tools", {}).items() if t["service"] == slug)
+             + "".join(f'<br><a href="/business-services/guides/{k}/">Example: {e(x["title"])}</a>'
+                       for k, x in C.get("examples", {}).items() if x["service"] == slug)
              + '<br><a href="/business-services/">All business services</a></p></aside>')
     main = (hero([("Business services", "/business-services/"), (name, None)], f"Business service · {group}", s["h1"],
                  s["answer"], ask(name, source=f"/business-services/{slug}/") + '<a class="button button-quiet" href="/business-services/">All business services</a>')
@@ -267,10 +269,12 @@ def main():
     built.append(guides_hub("/business-services/guides/", "Business service guides", "Buyer guides",
                             "What to outsource, and what to keep.",
                             "Practical guides for operators deciding whether to hand off document, record and queue work, and what a useful result looks like.",
-                            list(C.get("tools", {}).items()) + list(sg.items()), "/business-services/guides/"))
+                            list(C.get("tools", {}).items()) + list(C.get("examples", {}).items()) + list(sg.items()),
+                            "/business-services/guides/"))
     built += [article_page(f"/business-services/guides/{k}/", v, [("Business service guides", "/business-services/guides/"), (v["eyebrow"], None)], "Buyer guide")
               for k, v in sg.items()]
     built += [tool_page(k) for k in C.get("tools", {})]
+    built += [example_page(k) for k in C.get("examples", {})]
     for slug in RETIRED_GUIDES:
         redirect(f"/business-services/guides/{slug}/", "/business-services/guides/")
     ag = C["ai_guides"]
@@ -351,6 +355,66 @@ def tool_page(slug):
     f = ROOT / path.strip("/") / "index.html"
     f.write_text(f.read_text().replace("</head>", TOOL_CSS + "\n</head>").replace("</body>", '<script src="/assets/readiness-check.js" defer></script>\n</body>'))
     return out
+
+EXAMPLE_CSS = """<style>
+.example-banner{margin:0 0 28px;padding:16px 20px;border:1px solid #d8c27a;border-left:4px solid #665313;border-radius:12px;background:#fbf5e1;color:var(--ink);font-weight:700}
+.example-table caption{caption-side:top;text-align:left;padding:0 0 6px;color:#665313;font-size:.75rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+.example-table td:first-child{color:var(--ink);font-weight:700}
+.example-block{margin:0 0 28px}
+@media (max-width:700px){.example-table thead{position:absolute;left:-10000px}.example-table,.example-table tbody,.example-table tr,.example-table td{display:block;width:100%}
+.example-table tr{border-top:1px solid var(--line);padding:10px 0}.example-table td{border:0;padding:4px 0}
+.example-table td::before{content:attr(data-label);display:block;color:var(--ink);font-size:.72rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}}
+</style>"""
+
+
+def example_blocks(items):
+    parts = []
+    for b in items:
+        if "table" in b:
+            t = b["table"]
+            head = "".join(f'<th scope="col">{e(h)}</th>' for h in t["headers"])
+            rows = "".join("<tr>" + "".join(f'<td data-label="{e(t["headers"][i])}">{e(c)}</td>' for i, c in enumerate(r)) + "</tr>"
+                           for r in t["rows"])
+            cap = f'<caption>{e(t["caption"])}</caption>' if t.get("caption") else ""
+            parts.append(f'<div class="example-block"><table class="example-table">{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
+        else:
+            parts.append(blocks([b]))
+    return "".join(parts)
+
+
+def example_page(slug):
+    """A static worked example. Every page states that its content is fictional, before and within the sample."""
+    x = C["examples"][slug]
+    path = f"/business-services/guides/{slug}/"
+    from urllib.parse import quote
+    cta_href = f"/?interest=service&amp;work={quote(x['work'])}&amp;from={quote(path)}#contact"
+    banner = f'<p class="example-banner" role="note">{e(x["banner"])}</p>'
+    sections = "".join(
+        f'<section class="content-block"><h2>{e(sec["heading"])}</h2>'
+        + (f'<span class="example-label">Fictional</span>' if any("table" in b for b in sec["blocks"]) else "")
+        + example_blocks(sec["blocks"]) + "</section>" for sec in x["sections"])
+    footer = e(x["footer"])
+    for text, url in x.get("links", {}).items():
+        footer = footer.replace(e(text), f'<a href="{e(url)}" rel="noopener">{e(text)}</a>', 1)
+    related = "<br>".join(f'<a href="{href}">{e(label)}</a>' for label, href in x["related"])
+    main = (hero([("Business service guides", "/business-services/guides/"), (x["title"], None)], x["eyebrow"], x["h1"], x["answer"],
+                 f'<a class="button button-primary" href="{cta_href}">{e(x["cta_label"])}</a>'
+                 f'<a class="button button-quiet" href="/business-services/{x["service"]}/">See the service</a>')
+            + f'\n<section class="section section-white">\n  <div class="shell service-layout">\n'
+              f'    <aside class="service-aside"><h2>Illustrative example</h2><p>Published by Good Remedy. Reviewed {REVIEWED}.</p>'
+              f'<p>Everything in this example is fictional. It shows the form of the work, not a client result, and it is not legal, '
+              f'financial or other professional advice.</p><h2>Related</h2><p>{related}<br><a href="/business-services/guides/">See all guides</a></p></aside>\n'
+              f'    <div>{banner}{sections}' + (f'<p class="readiness-note" style="color:var(--slate);font-size:.9rem">{footer}</p>' if footer else "")
+            + "</div>\n  </div>\n</section>\n"
+            + footer_cta(x["cta_eyebrow"], x["cta_heading"], x["cta"],
+                         f'<a class="button button-primary" href="{cta_href}">{e(x["cta_label"])}</a>'))
+    ld = [{"@type": "Article", "headline": x["h1"], "description": x["meta_description"], "author": {"@id": f"{SITE}/#organization"},
+           "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": SITE + path}]
+    out = page(path, f"{x['title']} | Good Remedy", x["meta_description"], ld, main)
+    f = ROOT / path.strip("/") / "index.html"
+    f.write_text(f.read_text().replace("</head>", EXAMPLE_CSS + "\n</head>"))
+    return out
+
 
 def sitemap(built, today="2026-12-10"):
     """Keep the corporate entries, replace the acquisition entries with the pages just built."""

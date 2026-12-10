@@ -19,6 +19,11 @@
 /business-services/guides/supplier-onboarding-outsourcing/
 /business-services/guides/rfp-response-readiness/
 /business-services/guides/crm-data-quality-assessment/
+/business-services/guides/lease-critical-date-checklist/
+/business-services/guides/sop-completeness-assessment/
+/business-services/guides/qualified-b2b-meeting-example/
+/business-services/guides/contract-abstraction-sample/
+/business-services/guides/data-migration-reconciliation-example/
 /guides/
 /guides/ai-customer-onboarding/
 /guides/ai-implementation-partners/

@@ -1987,6 +1987,982 @@
    "cta_heading": "Need help with the cleanup?",
    "cta_label": "Discuss your CRM cleanup",
    "cta": "Good Remedy can profile an authorized CRM export, normalize approved fields, prepare duplicate and exception registers, propose changes for your review, and return a reconciled cleanup file or an agreed applied change set. No records are silently merged, deleted or reassigned. Scope and price are agreed after reviewing a sample. Please do not send customer records through the inquiry form."
+  },
+  "lease-critical-date-checklist": {
+   "source": "Operating Hub, Social Content row 19, GR-GROWTH-20261210-LEASE-05 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "Commercial Lease Critical-Date Checklist",
+   "eyebrow": "Free checklist · Lease abstraction",
+   "h1": "Are your lease dates ready to use?",
+   "answer": "A date in a spreadsheet is useful only when it can be traced to the current lease documents and its conditions are understood. Use this checklist to find the gaps in your critical-date register before treating it as an operating calendar. No lease upload or sign-in required.",
+   "meta_description": "Identify missing lease documents, source-linked dates, notice conditions and decision owners before relying on a lease calendar.",
+   "instructions": "Choose Yes if it has been checked and is satisfactory, Not yet for a known gap, or Unsure if it has not been checked. A documented absence of a type of term counts as Yes. This checks your own preparation, not the lease or anyone's legal rights. Your answers stay in this browser and are not sent anywhere.",
+   "questions": [
+    {
+     "label": "Document population",
+     "q": "Are the executed lease, relevant exhibits, amendments and notices accounted for?",
+     "action": "Obtain the missing authorized documents.",
+     "action_notyet": "Obtain the missing authorized documents.",
+     "action_unsure": "Verify the versions and completeness of the documents you hold.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Amendment relationship",
+     "q": "Have changes been linked to the base lease and to the terms they affect?",
+     "action": "Reconcile the amendments and keep the prior entries.",
+     "action_notyet": "Reconcile the amendments and keep the prior entries.",
+     "action_unsure": "Ask the reviewer to confirm which documents govern.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Parties and premises",
+     "q": "Are the parties, the premises and a stable lease identifier recorded?",
+     "action": "Create a source-linked lease identifier.",
+     "action_notyet": "Create a source-linked lease identifier.",
+     "action_unsure": "Verify them against the current documents.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Term dates",
+     "q": "Are commencement and expiry dates, and any conditional commencement or extensions, captured with references?",
+     "action": "Record the stated dates and any unresolved conditions.",
+     "action_notyet": "Record the stated dates and any unresolved conditions.",
+     "action_unsure": "Confirm the actual triggering facts and documents.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Options and notices",
+     "q": "Have renewal, extension, break, termination and other notice provisions been inventoried, including any documented absence?",
+     "action": "Create clause-linked entries for each provision.",
+     "action_notyet": "Create clause-linked entries for each provision.",
+     "action_unsure": "Verify the terms and whether they apply. Do not infer options.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Commercial milestones",
+     "q": "Are rent changes, review dates and other agreed business milestones captured where they apply?",
+     "action": "Extract the agreed terms and flag the gaps.",
+     "action_notyet": "Extract the agreed terms and flag the gaps.",
+     "action_unsure": "Verify the schedule and its source.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Date calculation basis",
+     "q": "For every derived date, has an authorized person reviewed the source rule, trigger date, calendar convention and assumptions?",
+     "action": "Separate explicit dates from derived ones, and route calculation and interpretation for review.",
+     "action_notyet": "Separate explicit dates from derived ones, and route calculation and interpretation for review.",
+     "action_unsure": "Verify the rule and the triggering facts. Do not guess a notice deadline.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Notice conditions",
+     "q": "Are the required notice method, recipient, conditions and proof of service identified where they apply?",
+     "action": "Capture the source wording and route any ambiguity to counsel or the owner.",
+     "action_notyet": "Capture the source wording and route any ambiguity to counsel or the owner.",
+     "action_unsure": "Confirm the instructions and their interpretation with the appropriate reviewer.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Conflicts and gaps",
+     "q": "Are ambiguous provisions, missing documents and conflicting dates tracked as open exceptions?",
+     "action": "Create a named exception register, and do not present unresolved dates as confirmed.",
+     "action_notyet": "Create a named exception register, and do not present unresolved dates as confirmed.",
+     "action_unsure": "Review the flagged terms with the owner or counsel.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Operational register",
+     "q": "Does every calendar entry have a lease identifier, event, source, standing and responsible owner?",
+     "action": "Build the register and assign owners.",
+     "action_notyet": "Build the register and assign owners.",
+     "action_unsure": "Inspect the entries and their evidence.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Review and reminders",
+     "q": "Have authorized people confirmed which dates are usable, with internal reminders kept distinct from contractual deadlines?",
+     "action": "Obtain review before relying on the dates, and set reminders. A reminder is not a notice.",
+     "action_notyet": "Obtain review before relying on the dates, and set reminders. A reminder is not a notice.",
+     "action_unsure": "Confirm the owner and the basis of each date. A reminder is not a notice.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Changes and reconciliation",
+     "q": "Is there a process to update affected entries when documents, triggering events or decisions change?",
+     "action": "Set a change and review procedure, and keep the old values.",
+     "action_notyet": "Set a change and review procedure, and keep the old values.",
+     "action_unsure": "Test a correction against an example.",
+     "critical": true,
+     "na": false
+    }
+   ],
+   "copy": {
+    "incomplete-heading": "Assessment incomplete.",
+    "incomplete-text": "Finish the questions or use the partial action list.",
+    "incomplete-critical": "Resolve these items before relying on the register.",
+    "critical-heading": "Important date-register prerequisites remain unresolved.",
+    "critical-text": "Resolve these before anyone relies on the register for a deadline or notice.",
+    "other-heading": "Register preparation work remains.",
+    "other-text": "The actions below identify the extraction, linking and review work still needed.",
+    "clear-heading": "Your answers identify no outstanding checklist items.",
+    "clear-text": "This does not establish the legal validity of any date, notice or option. Confirm the source documents, triggering facts and interpretation with your authorized reviewers.",
+    "critical-list": "Resolve first",
+    "other-list": "Register work",
+    "unanswered-list": "Not yet answered",
+    "status-notyet": "known gap",
+    "status-unsure": "not yet checked",
+    "note": "This checklist calculates no deadlines and inspects no lease. It is not legal advice; interpretation of dates, notices and options belongs with your authorized reviewers and counsel."
+   },
+   "service": "lease-abstraction-critical-dates",
+   "work": "Lease abstraction and critical dates",
+   "footer": "General preparation aid based on your answers. It does not compute deadlines or interpret leases. Background reading: RICS on negotiating heads of terms, which reflects UK practice and illustrates the kinds of terms involved, not US law.",
+   "links": {
+    "RICS on negotiating heads of terms": "https://ww3.rics.org/uk/en/journals/property-journal/what-to-look-for-in-negotiating-heads-of-terms.html"
+   },
+   "related": [
+    [
+     "The lease abstraction and critical dates service",
+     "/business-services/lease-abstraction-critical-dates/"
+    ],
+    [
+     "Guide: What belongs in a commercial lease abstract?",
+     "/business-services/guides/lease-abstraction-cost-and-scope/"
+    ]
+   ],
+   "service_button": "Lease abstraction service",
+   "cta_eyebrow": "Lease abstraction",
+   "cta_heading": "Need a critical-date register you can work from?",
+   "cta_label": "Discuss your lease abstract",
+   "cta": "Good Remedy extracts the agreed facts, reconciles amendments and flags ambiguity, with every entry linked to its source. We do not determine legal rights, interpret notices or assure dates; those stay with you and your counsel. Scope and price are agreed after reviewing a sample. Please do not send leases through the inquiry form."
+  },
+  "sop-completeness-assessment": {
+   "source": "Operating Hub, Social Content row 20, GR-GROWTH-20261210-SOP-06 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "SOP Completeness Assessment",
+   "eyebrow": "Free assessment · Process documentation",
+   "h1": "Could someone else actually run the work from your SOP?",
+   "answer": "A useful procedure captures the actual work, not just a polished list of steps. Use this checklist to find the gaps before training someone, handing the work off or automating it. No upload or sign-in required.",
+   "meta_description": "Check whether another person can use your SOP: purpose, inputs, steps, exceptions, decisions, handoffs and evidence of completion.",
+   "instructions": "Choose Yes if it has been checked and is satisfactory, Not yet for a known gap, or Unsure if it has not been checked. A recorded, verified absence counts as Yes. This is based on your answers, not a review of your SOP. Your answers stay in this browser and are not sent anywhere.",
+   "questions": [
+    {
+     "label": "Purpose and scope",
+     "q": "Does the SOP state the business result, where the work starts and ends, and what is outside scope?",
+     "action": "Define the work and its completion boundary.",
+     "action_notyet": "Define the work and its completion boundary.",
+     "action_unsure": "Confirm them with the actual process owner.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Current reality and sources",
+     "q": "Has the procedure been checked against actual practice and current, competent sources?",
+     "action": "Reconcile the written process with the records and the people doing the work.",
+     "action_notyet": "Reconcile the written process with the records and the people doing the work.",
+     "action_unsure": "Inspect representative actual cases.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Inputs and dependencies",
+     "q": "Are the required inputs, tools, access and prerequisites named?",
+     "action": "Inventory the prerequisites and the conditions under which the work fails.",
+     "action_notyet": "Inventory the prerequisites and the conditions under which the work fails.",
+     "action_unsure": "Ask an operator to walk through the preparation.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Steps and outputs",
+     "q": "Does each meaningful step say what is done, what information it needs and what it produces?",
+     "action": "Document the actual sequence and its outputs.",
+     "action_notyet": "Document the actual sequence and its outputs.",
+     "action_unsure": "Compare the SOP with a real example of the work.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Roles and decisions",
+     "q": "Are the people who do the work, the decision owners and the approval points clearly distinguished?",
+     "action": "Assign authority explicitly. Access to a tool is not authority.",
+     "action_notyet": "Assign authority explicitly. Access to a tool is not authority.",
+     "action_unsure": "Confirm who may decide and who may act.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Exceptions and escalation",
+     "q": "Does the SOP handle missing information, conflicts and exceptions without guessing?",
+     "action": "Document the known exception paths and how to escalate.",
+     "action_notyet": "Document the known exception paths and how to escalate.",
+     "action_unsure": "Review real exceptions with the operators.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Safety and regulated controls",
+     "q": "Are any applicable safety, professional, legal or regulated requirements taken from competent sources, including a confirmed absence where appropriate?",
+     "action": "Route them to qualified reviewers. Never invent controls.",
+     "action_notyet": "Route them to qualified reviewers. Never invent controls.",
+     "action_unsure": "Establish what applies with qualified people.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Handoffs",
+     "q": "Can another person recover the state of the work, its inputs, the next action and unresolved matters?",
+     "action": "Add a handoff record and status definitions.",
+     "action_notyet": "Add a handoff record and status definitions.",
+     "action_unsure": "Test a handoff.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Evidence and completion",
+     "q": "Does the procedure say how to verify the actual result, as distinct from recording that an action was attempted?",
+     "action": "Define the evidence of a completed outcome, and what incomplete or unknown looks like.",
+     "action_notyet": "Define the evidence of a completed outcome, and what incomplete or unknown looks like.",
+     "action_unsure": "Inspect accepted examples and compare them.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Versions and corrections",
+     "q": "Can the owner correct the procedure and the work that depends on it without losing prior history?",
+     "action": "Identify the version, owner, dependencies and correction procedure.",
+     "action_notyet": "Identify the version, owner, dependencies and correction procedure.",
+     "action_unsure": "Test a realistic change.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Independent usability",
+     "q": "Has someone who did not help write the SOP carried out a representative, permitted test or walkthrough?",
+     "action": "Run a safe, observed test, record the errors and revise.",
+     "action_notyet": "Run a safe, observed test, record the errors and revise.",
+     "action_unsure": "Confirm what was tested, by whom, and its limits.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Acceptance and maintenance",
+     "q": "Has the responsible owner reviewed the current version, the outstanding exceptions and who keeps it current?",
+     "action": "Obtain that review and set a revision trigger.",
+     "action_notyet": "Obtain that review and set a revision trigger.",
+     "action_unsure": "Verify which version is the current approved one.",
+     "critical": true,
+     "na": false
+    }
+   ],
+   "copy": {
+    "incomplete-heading": "Assessment incomplete.",
+    "incomplete-text": "Finish the questions or use the partial action list.",
+    "incomplete-critical": "Resolve these gaps before relying on the SOP for ordinary work.",
+    "critical-heading": "Important operating requirements remain unresolved.",
+    "critical-text": "Resolve these before anyone relies on the SOP to do the work.",
+    "other-heading": "Documentation work remains.",
+    "other-text": "The actions below identify what the procedure still needs.",
+    "clear-heading": "Your answers identify no outstanding checklist items.",
+    "clear-text": "This does not establish that the procedure works in every case or authorize its use. Verify the actual work and obtain any required approvals.",
+    "critical-list": "Resolve first",
+    "other-list": "Documentation work",
+    "unanswered-list": "Not yet answered",
+    "status-notyet": "known gap",
+    "status-unsure": "not yet checked",
+    "note": "This reflects your own answers only. It is not a certification and does not show that anyone can actually use the procedure."
+   },
+   "service": "sop-process-documentation",
+   "work": "SOP and process documentation",
+   "footer": "General self-assessment based on your answers. Background reading: the EPA's guidance for preparing standard operating procedures, which describes documented procedures within a quality system, not a universal compliance requirement.",
+   "links": {
+    "the EPA's guidance for preparing standard operating procedures": "https://www.epa.gov/quality/guidance-preparing-standard-operating-procedures"
+   },
+   "related": [
+    [
+     "The SOP and process documentation service",
+     "/business-services/sop-process-documentation/"
+    ],
+    [
+     "Guide: What should a useful SOP documentation service deliver?",
+     "/business-services/guides/sop-documentation-service/"
+    ]
+   ],
+   "service_button": "SOP documentation service",
+   "cta_eyebrow": "Process documentation",
+   "cta_heading": "Need an SOP another person can use?",
+   "cta_label": "Discuss your SOP",
+   "cta": "Good Remedy reviews the materials you agree to share, captures the steps, roles, decisions, exceptions and handoffs, and returns a reviewable procedure, with a checklist where useful. Your qualified experts govern any regulated or safety content. Please do not send confidential records through the inquiry form."
+  }
+ },
+ "examples": {
+  "qualified-b2b-meeting-example": {
+   "source": "Operating Hub, Social Content row 17, GR-GROWTH-20261210-MEETING-03 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "What Counts as a Qualified B2B Meeting?",
+   "eyebrow": "Illustrative example · B2B appointment setting",
+   "h1": "A qualified meeting is more than a booking.",
+   "answer": "A calendar invitation does not establish that a prospect fits your offer, or that a useful conversation took place. Agree the criteria before work begins. A good handoff shows exactly what is known, what remains unresolved and what happened.",
+   "meta_description": "See an illustrative qualified-meeting handoff, including the agreed criteria, evidence, held-meeting status and reviewer decision.",
+   "banner": "Illustrative sample only. Every company, event, date and source reference on this page is fictional. It is not a client result, an actual meeting or a guarantee.",
+   "sections": [
+    {
+     "heading": "The agreed definition",
+     "blocks": [
+      {
+       "p": "Fictional Company A sells a commercial facilities inspection service to multi-site businesses. Fictional Company B, a prospective buyer, has eight operating sites."
+      },
+      {
+       "p": "In this example, a meeting qualifies under criteria agreed in writing before any outreach: a US multi-site operator, an active inspection need, a facilities decision-maker attending, an expressed willingness to discuss an outside provider, and a meeting that actually takes place. No volume or price is implied."
+      }
+     ]
+    },
+    {
+     "heading": "The sample handoff",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Fictional handoff for Company B",
+        "headers": [
+         "Criterion",
+         "Illustrative evidence",
+         "Standing"
+        ],
+        "rows": [
+         [
+          "Account fits the target",
+          "Buyer-confirmed US operations at eight sites (E1)",
+          "Meets"
+         ],
+         [
+          "Live business need",
+          "Buyer describes an upcoming inspection project (E2)",
+          "Meets"
+         ],
+         [
+          "Relevant attendee",
+          "Facilities director confirms responsibility (E2)",
+          "Meets"
+         ],
+         [
+          "Willingness",
+          "Buyer asks for a conversation about outside support (E2)",
+          "Meets"
+         ],
+         [
+          "Meeting held",
+          "Host confirms the discussion took place (E3)",
+          "Meets"
+         ],
+         [
+          "Exclusions and contact basis",
+          "Permitted invitation and client exclusion check recorded before contact (E4)",
+          "Meets, in this illustration only"
+         ]
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Evidence index (all fictional)",
+        "headers": [
+         "Evidence",
+         "What it is"
+        ],
+        "rows": [
+         [
+          "E1",
+          "Fictional company profile"
+         ],
+         [
+          "E2",
+          "Fictional buyer correspondence"
+         ],
+         [
+          "E3",
+          "Fictional host meeting record"
+         ],
+         [
+          "E4",
+          "Fictional scope and contact-permission record"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "Outcome",
+     "blocks": [
+      {
+       "p": "Meeting held; submitted for client review; acceptance pending. It is not an accepted or billable outcome until the actual agreement and the reviewer's decision establish it."
+      },
+      {
+       "ul": [
+        "A booked meeting that does not take place is not a held meeting.",
+        "A meeting outside the agreed criteria does not qualify merely because it occurred.",
+        "A disagreement should name the disputed criterion and its evidence. The record is kept, and the matter is resolved under the agreed terms."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What a buyer receives",
+     "blocks": [
+      {
+       "ul": [
+        "One consistent handoff per meeting, with its recorded disposition",
+        "An open-item register where something is unresolved",
+        "A weekly summary that separates booked, held, submitted, accepted, disputed and disqualified meetings"
+       ]
+      },
+      {
+       "p": "Counts never substitute for review, and no sales conversion or meeting volume is promised. The service and the permitted contact channel are scoped before an engagement is accepted, and there is no automated bulk unsolicited outreach."
+      }
+     ]
+    }
+   ],
+   "service": "b2b-appointment-setting",
+   "work": "B2B appointment setting",
+   "footer": "",
+   "links": {},
+   "related": [
+    [
+     "The B2B appointment setting service",
+     "/business-services/b2b-appointment-setting/"
+    ]
+   ],
+   "cta_eyebrow": "B2B appointment setting",
+   "cta_heading": "Agree what qualifies before anyone is contacted.",
+   "cta_label": "Discuss your qualification criteria",
+   "cta": "Tell us what a useful first meeting looks like for your business. Please do not send customer details through the inquiry form."
+  },
+  "contract-abstraction-sample": {
+   "source": "Operating Hub, Social Content row 18, GR-GROWTH-20261210-CONTRACT-04 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "Contract Abstraction Sample Register",
+   "eyebrow": "Illustrative example · Contract abstraction",
+   "h1": "Turn contract documents into an inspectable business register.",
+   "answer": "A contract register should show each field, its source and whether it needs further review. It must not turn ambiguous wording into an invented answer. The miniature example below is fictional; it is not a contract template or legal advice.",
+   "meta_description": "See a fictional contract abstraction example with cited terms, an amendment, review exceptions and a structured register.",
+   "banner": "Illustrative sample only. Every party, document and clause on this page is invented for illustration.",
+   "sections": [
+    {
+     "heading": "The source packet",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Fictional source documents",
+        "headers": [
+         "Document and location",
+         "Clause (fictional)"
+        ],
+        "rows": [
+         [
+          "Base agreement C-01, p.1 §1",
+          "“Supplier A provides monthly equipment inspection services to Customer B.”"
+         ],
+         [
+          "C-01, p.2 §3",
+          "“Service begins 1 January 2027 and ends 31 December 2027.”"
+         ],
+         [
+          "C-01, p.2 §4",
+          "“Monthly service fee USD 2,000.”"
+         ],
+         [
+          "C-01, p.3 §6",
+          "“Renewal requires written agreement of both parties.”"
+         ],
+         [
+          "C-01, p.4 §8",
+          "“Insurance requirements are specified in Exhibit A.”"
+         ],
+         [
+          "Signed amendment A-01, p.1 §2",
+          "“Effective 1 July 2027, replace the monthly service fee in section 4 with USD 2,400.”"
+         ],
+         [
+          "Exhibit A",
+          "Not supplied in this sample."
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "The register",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Fictional contract register",
+        "headers": [
+         "Field",
+         "Extracted value",
+         "Source",
+         "Standing"
+        ],
+        "rows": [
+         [
+          "Parties",
+          "Supplier A / Customer B",
+          "C-01 p.1 §1",
+          "Extracted"
+         ],
+         [
+          "Service",
+          "Monthly equipment inspection",
+          "C-01 p.1 §1",
+          "Extracted"
+         ],
+         [
+          "Start",
+          "2027-01-01",
+          "C-01 p.2 §3",
+          "Extracted"
+         ],
+         [
+          "End",
+          "2027-12-31",
+          "C-01 p.2 §3",
+          "Extracted"
+         ],
+         [
+          "Fee, January to June",
+          "USD 2,000 per month",
+          "C-01 p.2 §4, with A-01 p.1 §2",
+          "Extracted; prior period kept"
+         ],
+         [
+          "Fee, July to December",
+          "USD 2,400 per month",
+          "A-01 p.1 §2",
+          "Extracted"
+         ],
+         [
+          "Renewal",
+          "Written agreement of both parties",
+          "C-01 p.3 §6",
+          "Source wording kept"
+         ],
+         [
+          "Insurance",
+          "Not established",
+          "C-01 p.4 §8; Exhibit A absent",
+          "Open exception EX-01"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "The register does not calculate enforceability, renewal rights or payment liability, and it does not infer terms that are not in the documents. The amendment is linked to the base agreement, and the prior fee is kept rather than overwritten."
+      }
+     ]
+    },
+    {
+     "heading": "Exceptions",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Fictional exception register",
+        "headers": [
+         "ID",
+         "Item",
+         "Reason",
+         "Next action",
+         "Owner",
+         "Status"
+        ],
+        "rows": [
+         [
+          "EX-01",
+          "Insurance requirements",
+          "Referenced Exhibit A not available",
+          "Obtain an authorized copy",
+          "Client contract administrator",
+          "Open"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "A completed abstraction includes its named exceptions. It does not resolve every underlying contract question, and an extraction is not a legal interpretation."
+      }
+     ]
+    },
+    {
+     "heading": "What a buyer receives",
+     "blocks": [
+      {
+       "ul": [
+        "A structured register in the agreed format",
+        "A document list with field-level references",
+        "Amendment history, with prior values kept",
+        "An exception list and a path for client review"
+       ]
+      },
+      {
+       "p": "Good Remedy extracts and organizes business facts. Counsel or authorized client staff decide questions of ambiguity, rights and enforceability. Scope and price are agreed after reviewing a sample."
+      }
+     ]
+    }
+   ],
+   "service": "contract-abstraction",
+   "work": "Contract abstraction",
+   "footer": "Background reading: FAR 4.801 describes what federal contract files should contain. It illustrates file completeness for government contracts only; it is not a private-sector legal requirement or authority for interpreting a contract.",
+   "links": {
+    "FAR 4.801": "https://www.acquisition.gov/far/4.801"
+   },
+   "related": [
+    [
+     "The contract abstraction service",
+     "/business-services/contract-abstraction/"
+    ],
+    [
+     "The lease abstraction service",
+     "/business-services/lease-abstraction-critical-dates/"
+    ],
+    [
+     "The SOP documentation service",
+     "/business-services/sop-process-documentation/"
+    ]
+   ],
+   "cta_eyebrow": "Contract abstraction",
+   "cta_heading": "Need a register you can inspect?",
+   "cta_label": "Discuss your contract register",
+   "cta": "Describe the document set and the fields you need. Please do not send confidential contracts through the inquiry form."
+  },
+  "data-migration-reconciliation-example": {
+   "source": "Operating Hub, Social Content row 21, GR-GROWTH-20261210-MIGRATION-07 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "Data Migration Reconciliation: A Worked Example",
+   "eyebrow": "Illustrative example · Data migration",
+   "h1": "How do you know the right data actually arrived?",
+   "answer": "A successful import is not a successful migration. A useful reconciliation accounts for every source record and every approved change or exception, and checks the actual destination. Below is a small fictional CRM example, not a client result.",
+   "meta_description": "Learn why matching row counts is not enough. See a fictional source-to-target reconciliation with duplicate, held, field and relationship exceptions.",
+   "banner": "Illustrative sample only. Every record, name and value on this page is fictional.",
+   "sections": [
+    {
+     "heading": "The agreed rules",
+     "blocks": [
+      {
+       "ul": [
+        "Preserve source IDs or their mappings",
+        "Map the status “Current” to “Active”",
+        "Preserve opt-outs",
+        "Merge A02 into A01 only, and only after documented approval",
+        "Do not import A04 until its required account identifier is resolved"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "The source",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Source accounts (5)",
+        "headers": [
+         "Account",
+         "Name",
+         "Status",
+         "Opt-out",
+         "Note"
+        ],
+        "rows": [
+         [
+          "A01",
+          "Example North",
+          "Current",
+          "Yes",
+          ""
+         ],
+         [
+          "A02",
+          "Example North",
+          "Current",
+          "Yes",
+          "Duplicate of A01"
+         ],
+         [
+          "A03",
+          "Example South",
+          "Current",
+          "No",
+          ""
+         ],
+         [
+          "A04",
+          "Example West",
+          "",
+          "No",
+          "Identifier missing"
+         ],
+         [
+          "A05",
+          "Example East",
+          "Closed",
+          "No",
+          ""
+         ]
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Source contacts (3)",
+        "headers": [
+         "Contact",
+         "Attached to"
+        ],
+        "rows": [
+         [
+          "C01",
+          "A01"
+         ],
+         [
+          "C02",
+          "A02"
+         ],
+         [
+          "C03",
+          "A03"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "What should arrive",
+     "blocks": [
+      {
+       "p": "Three accounts: 5 source accounts, less 1 approved duplicate merge, less 1 held record."
+      },
+      {
+       "table": {
+        "caption": "Expected accounts",
+        "headers": [
+         "Target",
+         "From",
+         "Status",
+         "Opt-out"
+        ],
+        "rows": [
+         [
+          "T01",
+          "A01 + A02 (approved merge)",
+          "Active",
+          "Yes"
+         ],
+         [
+          "T03",
+          "A03",
+          "Active",
+          "No"
+         ],
+         [
+          "T05",
+          "A05",
+          "Closed",
+          "No"
+         ],
+         [
+          "—",
+          "A04",
+          "Held, not imported",
+          "—"
+         ]
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Expected relationships",
+        "headers": [
+         "Contact",
+         "Expected parent"
+        ],
+        "rows": [
+         [
+          "C01",
+          "T01"
+         ],
+         [
+          "C02",
+          "T01"
+         ],
+         [
+          "C03",
+          "T03"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "The first pass: counts match, the data does not",
+     "blocks": [
+      {
+       "table": {
+        "caption": "First-pass reconciliation (original observation, kept)",
+        "headers": [
+         "Check",
+         "Expected",
+         "Observed",
+         "Disposition"
+        ],
+        "rows": [
+         [
+          "Account count",
+          "3",
+          "3",
+          "Count matches"
+         ],
+         [
+          "Source dispositions",
+          "A01 and A02 to T01; A03 to T03; A05 to T05; A04 held",
+          "As expected",
+          "Accounted for"
+         ],
+         [
+          "Contact count",
+          "3",
+          "3",
+          "Count matches"
+         ],
+         [
+          "T01 opt-out",
+          "Yes",
+          "No",
+          "Exception E1"
+         ],
+         [
+          "C02 parent",
+          "T01",
+          "T03",
+          "Exception E2"
+         ],
+         [
+          "A04",
+          "Held, not imported",
+          "Held",
+          "Unresolved source exception E3"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Both counts match, yet the first pass fails the value and relationship checks. On this evidence, no production cutover and no contact with any downstream record is authorized."
+      }
+     ]
+    },
+    {
+     "heading": "Correction and recheck",
+     "blocks": [
+      {
+       "p": "An authorized correction restores T01's opt-out to Yes and C02's parent to T01. The exact target is then read back again."
+      },
+      {
+       "table": {
+        "caption": "Corrected readback (fictional)",
+        "headers": [
+         "Check",
+         "Expected",
+         "Observed after correction",
+         "Disposition"
+        ],
+        "rows": [
+         [
+          "Accounts",
+          "3",
+          "3",
+          "Matches"
+         ],
+         [
+          "Contacts",
+          "3",
+          "3",
+          "Matches"
+         ],
+         [
+          "IDs, status and opt-outs",
+          "As expected",
+          "As expected",
+          "E1 resolved"
+         ],
+         [
+          "Relationships",
+          "C01 and C02 to T01; C03 to T03",
+          "As expected",
+          "E2 resolved"
+         ],
+         [
+          "A04",
+          "Held",
+          "Held",
+          "E3 open, pending approved source data"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "The original failed observation stays in the record. Passing these checks does not verify every field, or any future migration. Owner acceptance of the scope and exceptions, and the decision to cut over, are separate from the test result. Nothing here suggests that an opt-out may be removed or a contact recontacted."
+      }
+     ]
+    },
+    {
+     "heading": "What a reconciliation package contains",
+     "blocks": [
+      {
+       "ul": [
+        "A preserved, authorized snapshot of the source",
+        "The field mapping and approved transformation rules",
+        "One disposition for every source record",
+        "Expected destination IDs and counts",
+        "The actual readback, with critical-value and relationship checks",
+        "An exception register and change log",
+        "A recovery plan, and sign-off"
+       ]
+      },
+      {
+       "p": "In this example the count was necessary evidence, but not sufficient."
+      }
+     ]
+    }
+   ],
+   "service": "data-migration-cleanup",
+   "work": "Data migration and reconciliation",
+   "footer": "Background reading, as technical examples only (not a claim of any implemented integration): Microsoft's suggested workflow for a complex data migration, and AWS Database Migration Service data validation.",
+   "links": {
+    "Microsoft's suggested workflow for a complex data migration": "https://learn.microsoft.com/en-us/power-platform/architecture/key-concepts/data-migration/workflow-complex-data-migration",
+    "AWS Database Migration Service data validation": "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Validating.html"
+   },
+   "related": [
+    [
+     "The data migration and reconciliation service",
+     "/business-services/data-migration-cleanup/"
+    ],
+    [
+     "The CRM cleanup service",
+     "/business-services/crm-cleanup/"
+    ],
+    [
+     "Guide: Clean the CRM before you migrate it",
+     "/business-services/guides/crm-cleanup-before-migration/"
+    ]
+   ],
+   "cta_eyebrow": "Data migration",
+   "cta_heading": "Check the migration, not just the import.",
+   "cta_label": "Discuss your migration",
+   "cta": "Good Remedy prepares the mappings, tests a bounded batch and verifies the agreed result, keeping the original records and every exception. No live cutover happens before the appropriate approval. Scope and price are agreed after reviewing a sample. Please do not send records through the inquiry form."
   }
  }
 }
