@@ -18,9 +18,9 @@ e = html.escape
 # Credible bounded services: slug -> (short name, group, card line). Order is the hub order.
 SERVICES = {
     "b2b-appointment-setting": ("B2B appointment setting", "Win and grow",
-        "Outbound email run end to end: list, messages, replies, and qualified meetings on your calendar."),
+        "Researched, individually reviewed outbound email that books qualified meetings with your team."),
     "rfp-bid-response": ("RFP and bid response", "Win and grow",
-        "Every requirement mapped and answered from facts you approve, with what is missing made explicit."),
+        "A prepared response mapped to every requirement, with open items listed before you decide to submit."),
     "contract-abstraction": ("Contract abstraction", "Documents and records",
         "Key terms out of the PDFs and into a structured register, each tied to its source."),
     "lease-abstraction-critical-dates": ("Lease abstraction and critical dates", "Documents and records",
@@ -144,9 +144,10 @@ def hero(crumbs, eyebrow, h1, lede, actions):
 </section>"""
 
 
-def ask(name, label="Ask about this service"):
+def ask(name, label="Ask about this service", source="/business-services/"):
     from urllib.parse import quote
-    return f'<a class="button button-primary" href="/?interest=service&amp;work={quote(name)}#contact">{e(label)}</a>'
+    return (f'<a class="button button-primary" href="/?interest=service&amp;work={quote(name)}&amp;from={quote(source)}#contact">'
+            f'{e(label)}</a>')
 
 
 def footer_cta(eyebrow, h2, p, action):
@@ -173,11 +174,11 @@ def service_page(slug):
              + (f'<br><a href="/business-services/guides/{guide}/">Guide: {e(C["service_guides"][guide]["h1"])}</a>' if guide else "")
              + '<br><a href="/business-services/">All business services</a></p></aside>')
     main = (hero([("Business services", "/business-services/"), (name, None)], f"Business service · {group}", s["h1"],
-                 s["answer"], ask(name) + '<a class="button button-quiet" href="/business-services/">All business services</a>')
+                 s["answer"], ask(name, source=f"/business-services/{slug}/") + '<a class="button button-quiet" href="/business-services/">All business services</a>')
             + f'\n<section class="section section-white">\n  <div class="shell service-layout">\n    {aside}\n    <div>{sections}</div>\n  </div>\n</section>\n'
             + footer_cta("Business service", "Start with the actual work.",
                          "Send the backlog, document set, queue or current process. We will confirm whether the scope fits before anything moves.",
-                         ask(name, f"Ask about {name.lower()}")))
+                         ask(name, "Ask about this service", f"/business-services/{slug}/")))
     ld = [{"@type": "Service", "name": s["h1"], "serviceType": name, "description": s["answer"],
            "provider": {"@id": f"{SITE}/#organization"}, "areaServed": "US", "url": f"{SITE}/business-services/{slug}/"}]
     desc = s["meta_description"] or s["answer"]
@@ -188,13 +189,13 @@ def article_page(path, data, crumbs, kind):
     sections = "".join(
         f'<section class="content-block"><h2>{e(sec["heading"])}</h2>{blocks(sec["blocks"])}</section>' for sec in data["sections"])
     main = (hero(crumbs, data["eyebrow"], data["h1"], data["answer"],
-                 '<a class="button button-primary" href="/#contact">Start a conversation</a>')
+                 f'<a class="button button-primary" href="/?from={path}#contact">Start a conversation</a>')
             + f'\n<section class="section section-white">\n  <div class="shell service-layout">\n'
               f'    <aside class="service-aside"><h2>{e(kind)}</h2><p>Published by Good Remedy. Reviewed {REVIEWED}.</p>'
               f'<p>General guidance, not legal, financial or other professional advice. Examples are illustrative.</p>'
-              f'<p><a href="{crumbs[0][1]}">More {e(crumbs[0][0].lower())}</a></p></aside>\n    <div>{sections}</div>\n  </div>\n</section>\n'
+              f'<p><a href="{crumbs[0][1]}">See all guides</a></p></aside>\n    <div>{sections}</div>\n  </div>\n</section>\n'
             + footer_cta(kind, "Bring one piece of work.", "Tell us what needs to happen and where it gets stuck. We will say whether there is a useful first step.",
-                         '<a class="button button-primary" href="/#contact">Start a conversation</a>'))
+                         f'<a class="button button-primary" href="/?from={path}#contact">Start a conversation</a>'))
     ld = [{"@type": "Article", "headline": data["h1"], "description": data["answer"], "author": {"@id": f"{SITE}/#organization"},
            "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": SITE + path}]
     return page(path, f"{data['h1']} | Good Remedy", data["meta_description"] or data["answer"], ld, main)
@@ -224,20 +225,20 @@ def services_hub():
                  "Alongside its AI operations work, Good Remedy takes on bounded business work that a team needs finished but "
                  "lacks the capacity to carry: winning work, documents and records, and data cleanup. Each service has a defined "
                  "result, a stated boundary, and a person at Good Remedy who answers for it.",
-                 '<a class="button button-primary" href="/?interest=service#contact">Describe the work</a>'
+                 '<a class="button button-primary" href="/?interest=service&amp;from=/business-services/#contact">Describe the work</a>'
                  '<a class="button button-quiet" href="/business-services/guides/">Buyer guides</a>')
             + f'\n<section class="section entry-section">\n  <div class="shell">\n{body}\n'
               '<section class="content-block"><p class="eyebrow dark-eyebrow">Recurring work, run as an operation</p>'
               '<h2>Some work is a queue, not a project.</h2><p>Good Remedy carries recurring queue work only as a managed '
               'operation: scoped through a pilot, run in your systems with your approval rules, and judged on an observed result. '
-              f'Examples:</p><ul class="plain-list">{ops}</ul><p><a href="/transformation-implementation/">How a managed pilot works</a></p></section>'
+              f'Examples:</p><ul class="plain-list">{ops}</ul><p style="margin-top:20px"><a href="/transformation-implementation/">How a managed pilot works</a></p></section>'
               '<section class="content-block"><p class="eyebrow dark-eyebrow">How every service starts</p><p>Send a sample of the '
               'actual work. Scope, result, boundary and price are agreed in writing before anything begins. We do not invent facts, '
               'claims or credentials to make work look complete, and we say plainly when a job is not a fit.</p></section>'
               "\n  </div>\n</section>\n"
             + footer_cta("Business services", "Bring the work you need finished.",
                          "Describe the backlog, document set or process. We will tell you what we can deliver, in what time and at what price.",
-                         '<a class="button button-primary" href="/?interest=service#contact">Describe the work</a>'))
+                         '<a class="button button-primary" href="/?interest=service&amp;from=/business-services/#contact">Describe the work</a>'))
     ld = [{"@type": "CollectionPage", "name": "Business services", "url": f"{SITE}/business-services/"}]
     return page("/business-services/", "Business Services: Defined Business Work, Finished | Good Remedy",
                 "Good Remedy takes on bounded business work: B2B appointment setting, RFP responses, contract and lease abstraction, "

@@ -5,19 +5,20 @@
    "source_path": "business-services/b2b-appointment-setting/index.html",
    "eyebrow": "Good Remedy / Run the back office",
    "h1": "B2B Email Appointment Setting and Outbound Sales Support",
-   "answer": "If your closers have room but prospecting is inconsistent, we run the outbound function: build the list, send the messages, handle replies and put qualified conversations on the calendar.",
-   "meta_description": "Good Remedy runs B2B outbound email from target definition through reply handling and qualified meetings on the calendar.",
+   "answer": "If your team can take more sales conversations but prospecting is inconsistent, we run the outbound email work: research the accounts, write and send individually reviewed messages from an agreed outreach identity, handle replies, and book qualified meetings with your team.",
+   "meta_description": "Good Remedy runs researched, individually reviewed B2B outbound email, from the target definition through replies and qualified meetings booked with your team.",
    "sections": [
     {
      "heading": "What we do",
      "blocks": [
       {
        "ul": [
-        "Define the ICP and what counts as a qualified meeting",
-        "Build and verify account and contact lists",
-        "Write and operate email sequences",
-        "Triage replies and ask the minimum useful qualification questions",
-        "Book, confirm and track meetings and no-shows"
+        "Agree the target accounts, the exclusion list and a written definition of a qualified meeting",
+        "Research and verify each account and contact before anyone is contacted",
+        "Write messages from facts you approve, and send them individually, with follow-up, from the outreach identity agreed with you",
+        "Handle replies, ask the few questions that establish qualification, and honor every opt-out",
+        "Book meetings through your calendar and document each one in a handoff your reviewer can confirm or dispute",
+        "Send a weekly update on activity, responses, qualified opportunities and meetings"
        ]
       }
      ]
@@ -27,9 +28,9 @@
      "blocks": [
       {
        "ul": [
-        "B2B service firms with a clear offer",
-        "Small software companies with closers but limited prospecting coverage",
-        "Implementation, consulting and professional-services firms testing a market"
+        "B2B firms with a clear offer and room for more first meetings",
+        "Teams with people who can run the sales call but limited prospecting coverage",
+        "Service and professional firms testing a defined market"
        ]
       }
      ]
@@ -39,10 +40,10 @@
      "blocks": [
       {
        "ul": [
-        "Product or service facts and exclusions",
-        "Target account and buyer definition",
-        "Client-approved sending infrastructure",
-        "Calendar access and a written qualified-meeting definition"
+        "Your service facts, positioning material and any claims you do not want made",
+        "Target account and buyer definition, and an exclusion list of current clients and active prospects",
+        "Approval of the messaging, the outreach identity and the sending channel",
+        "A booking link and a named reviewer for meeting handoffs"
        ]
       }
      ]
@@ -51,7 +52,7 @@
      "heading": "What done means",
      "blocks": [
       {
-       "p": "The customer gets a clean disposition trail from target through reply, qualification, meeting booked, meeting held or disqualified, plus a weekly operating report."
+       "p": "Every meeting arrives with a handoff showing the qualification checks it meets, and every contacted account has a recorded outcome: replied, qualified, booked, held, declined or opted out."
       }
      ]
     },
@@ -59,7 +60,7 @@
      "heading": "Boundary",
      "blocks": [
       {
-       "p": "We do not invent personalization, customer proof or product claims, and we do not guarantee a number of meetings or sales. No-show and out-of-criteria meetings are not billed as held qualified meetings."
+       "p": "This is researched, individually reviewed outreach at a measured volume, not bulk email. We do not invent personalization, customer proof or product claims, and we do not guarantee a number of meetings or sales. Volume targets are agreed with you and adjusted as results come in."
       }
      ]
     },
@@ -67,16 +68,20 @@
      "heading": "Common questions",
      "blocks": [
       {
-       "q": "Do you cold call?",
-       "a": "The service is email-based. Cold calling, paid media and automated LinkedIn messaging are outside the base scope."
+       "q": "How is it priced?",
+       "a": "Agreed in writing for each engagement. It can be priced per qualified meeting that actually takes place, with no charge for no-shows or meetings that do not meet the agreed definition."
       },
       {
        "q": "What counts as a qualified meeting?",
-       "a": "The account must fit the agreed ICP, the attendee must be an agreed buyer or legitimate influencer, they must know why the meeting is happening, and the meeting must actually occur."
+       "a": "Whatever the written definition agreed at the start says: typically an account that fits the target, a decision-maker who attends, and a real need. Each meeting is documented against that definition."
       },
       {
-       "q": "Who owns the sales call?",
-       "a": "The client does. Good Remedy runs the prospecting and scheduling function unless a broader sales engagement is separately agreed."
+       "q": "Do you cold call?",
+       "a": "No. The service is email-based. Calling, paid media and automated LinkedIn messaging are outside its scope."
+      },
+      {
+       "q": "Who runs the sales call?",
+       "a": "You do. Good Remedy runs the prospecting and booking work."
       }
      ]
     }
@@ -87,18 +92,18 @@
    "eyebrow": "Good Remedy / Finish the work",
    "h1": "Outsourced RFP and Bid Response Writing and Assembly",
    "answer": "The valuable part of an RFP response is not making prose sound polished. It is answering every requirement with facts the company can stand behind and knowing what is still missing before submission.",
-   "meta_description": "Good Remedy turns an RFP plus client source material into a submission-ready response packet with compliance matrix and missing-item register.",
+   "meta_description": "Good Remedy turns an RFP and your source material into a prepared response packet with a compliance matrix and a register of what is still missing, so you can decide when it is ready to submit.",
    "sections": [
     {
      "heading": "What we do",
      "blocks": [
       {
        "ul": [
-        "Build solicitation requirement matrix and compliance checklist",
+        "Build the solicitation requirement matrix and compliance checklist",
         "Inventory source material and required attachments",
-        "Draft response narrative from client-approved facts",
-        "Surface missing evidence, answers and forms",
-        "Run final completeness review and one revision round"
+        "Draft the response from facts you approve",
+        "Surface missing evidence, answers, forms and signatures",
+        "Run a completeness review against the solicitation, with one revision round"
        ]
       }
      ]
@@ -132,7 +137,7 @@
      "heading": "What done means",
      "blocks": [
       {
-       "p": "The response packet is organized against the solicitation, missing items are explicit, required attachments are accounted for and the client can make the final submission decision."
+       "p": "The prepared response is organized against the solicitation, and every requirement is either answered from approved material or listed as an open item. Submission readiness is a separate determination that rests with you: final pricing, representations, certifications and signatures are confirmed by your authorized people before anything is submitted."
       }
      ]
     },
@@ -149,7 +154,7 @@
      "blocks": [
       {
        "q": "Do you submit the proposal?",
-       "a": "The base service returns a submission-ready packet. Submission can be supported where the portal and client authority permit it."
+       "a": "The service returns a prepared response packet and a list of anything still open. Once your authorized people confirm it is ready, submission can be supported where the portal and your authority permit it."
       },
       {
        "q": "Who owns pricing?",
