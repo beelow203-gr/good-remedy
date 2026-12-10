@@ -17,6 +17,7 @@
 /business-services/guides/outsourced-accounts-receivable-follow-up/
 /business-services/guides/outsourced-order-management/
 /business-services/guides/supplier-onboarding-outsourcing/
+/business-services/guides/rfp-response-readiness/
 /guides/
 /guides/ai-customer-onboarding/
 /guides/ai-implementation-partners/

@@ -172,6 +172,8 @@ def service_page(slug):
                'decision owners, and a result you can inspect.</p>'
              + "<h2>Related</h2><p>" + "<br>".join(f'<a href="/business-services/{o}/">{e(SERVICES[o][0])}</a>' for o in related)
              + (f'<br><a href="/business-services/guides/{guide}/">Guide: {e(C["service_guides"][guide]["h1"])}</a>' if guide else "")
+             + "".join(f'<br><a href="/business-services/guides/{k}/">Free checklist: {e(t["title"])}</a>'
+                       for k, t in C.get("tools", {}).items() if t["service"] == slug)
              + '<br><a href="/business-services/">All business services</a></p></aside>')
     main = (hero([("Business services", "/business-services/"), (name, None)], f"Business service · {group}", s["h1"],
                  s["answer"], ask(name, source=f"/business-services/{slug}/") + '<a class="button button-quiet" href="/business-services/">All business services</a>')
@@ -265,9 +267,10 @@ def main():
     built.append(guides_hub("/business-services/guides/", "Business service guides", "Buyer guides",
                             "What to outsource, and what to keep.",
                             "Practical guides for operators deciding whether to hand off document, record and queue work, and what a useful result looks like.",
-                            list(sg.items()), "/business-services/guides/"))
+                            list(C.get("tools", {}).items()) + list(sg.items()), "/business-services/guides/"))
     built += [article_page(f"/business-services/guides/{k}/", v, [("Business service guides", "/business-services/guides/"), (v["eyebrow"], None)], "Buyer guide")
               for k, v in sg.items()]
+    built += [tool_page(k) for k in C.get("tools", {})]
     for slug in RETIRED_GUIDES:
         redirect(f"/business-services/guides/{slug}/", "/business-services/guides/")
     ag = C["ai_guides"]
@@ -279,6 +282,70 @@ def main():
     (ROOT / "tools" / "built_pages.txt").write_text("\n".join(built) + "\n")
     sitemap(built)
     print(len(built), "pages;", len(OPERATIONS) + len(RETIRED) + len(RETIRED_GUIDES), "redirects")
+
+
+TOOL_CSS = """<style>
+.readiness-form fieldset{margin:0 0 14px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.readiness-form legend{padding:0 6px;font-weight:850;color:var(--ink)}
+.readiness-form .q-text{margin:0 0 12px;color:var(--slate)}
+.readiness-form .choices{display:flex;flex-wrap:wrap;gap:8px}
+.readiness-form .choices label{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:.92rem}
+.readiness-form .choices input{accent-color:#665313}
+.readiness-form .choices label:has(input:checked){border-color:#665313;background:#f6edcc}
+.readiness-form .choices input:focus-visible{outline:2px solid #665313;outline-offset:2px}
+.readiness-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px}
+.readiness-bar [data-readiness-progress]{margin-right:auto;color:var(--slate);font-weight:800}
+.readiness-bar button{border:1px solid var(--line);border-radius:999px;background:#fff;padding:9px 16px;font:inherit;font-weight:800;cursor:pointer}
+.readiness-result{position:sticky;top:110px;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.readiness-result h2{font-size:1.4rem}.readiness-result h3{margin:18px 0 8px;font-size:1rem}
+.readiness-result li strong{color:var(--ink)}.readiness-note{margin-top:16px;font-size:.86rem;color:var(--slate)}
+@media (max-width:900px){.readiness-result{position:static}}
+@media print{.site-header,.site-footer,.service-footer-cta,.hero-actions,.readiness-bar button,.skip-link{display:none!important}
+.service-hero{padding:0!important;background:none!important;color:#000!important}.service-hero h1,.service-hero p{color:#000!important}
+.readiness-result{position:static;border:0}.readiness-form fieldset{break-inside:avoid}}
+</style>"""
+
+
+def tool_page(slug):
+    t = C["tools"][slug]
+    path = f"/business-services/guides/{slug}/"
+    from urllib.parse import quote
+    cta_href = f"/?interest=service&amp;work={quote(t['work'])}&amp;from={quote(path)}#contact"
+    fields = ""
+    for i, q in enumerate(t["questions"], 1):
+        opts = [("yes", "Yes"), ("notyet", "Not yet"), ("unsure", "Unsure")] + ([("na", "N/A, confirmed none apply")] if q["na"] else [])
+        radios = "".join(f'<label><input type="radio" name="q{i}" value="{v}"> {e(l)}</label>' for v, l in opts)
+        fields += (f'<fieldset data-question data-number="{i:02d}" data-label="{e(q["label"])}" data-action="{e(q["action"])}"'
+                   + (" data-critical" if q["critical"] else "")
+                   + f'><legend>{i:02d} · {e(q["label"])}</legend><p class="q-text">{e(q["q"])}</p><div class="choices">{radios}</div></fieldset>')
+    guide = C["service_guides"][t["guide"]]["h1"]
+    main = (hero([("Business service guides", "/business-services/guides/"), (t["title"], None)], t["eyebrow"], t["h1"], t["answer"],
+                 f'<a class="button button-primary" href="#check">Start the checklist</a>'
+                 f'<a class="button button-quiet" href="/business-services/{t["service"]}/">RFP response service</a>')
+            + f'''
+<section class="section section-white" id="check">
+  <div class="shell service-layout">
+    <aside class="readiness-result" data-readiness-result aria-live="polite"></aside>
+    <div><p class="eyebrow dark-eyebrow">The checklist</p><p>{e(t["instructions"])}</p>
+      <form class="readiness-form" data-readiness>
+        <div class="readiness-bar"><span data-readiness-progress aria-live="polite"></span><button type="button" data-readiness-print>Print or save</button><button type="reset">Reset</button></div>
+        {fields}
+      </form>
+      <p class="readiness-note">{e(t["footer"])}</p>
+    </div>
+  </div>
+</section>
+'''
+            + footer_cta("RFP and bid response", "Need help preparing the response?", t["cta"],
+                         f'<a class="button button-primary" href="{cta_href}">Discuss your RFP</a>'
+                         f'<p style="margin-top:18px"><a href="/business-services/{t["service"]}/">The RFP response service</a> · '
+                         f'<a href="/business-services/guides/{t["guide"]}/">Guide: {e(guide)}</a></p>'))
+    ld = [{"@type": "WebPage", "name": t["title"], "description": t["meta_description"], "url": SITE + path,
+           "publisher": {"@id": f"{SITE}/#organization"}}]
+    out = page(path, f"{t['title']} | Good Remedy", t["meta_description"], ld, main)
+    f = ROOT / path.strip("/") / "index.html"
+    f.write_text(f.read_text().replace("</head>", TOOL_CSS + "\n</head>").replace("</body>", '<script src="/assets/readiness-check.js" defer></script>\n</body>'))
+    return out
 
 
 def sitemap(built, today="2026-12-10"):
