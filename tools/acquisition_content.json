@@ -1787,10 +1787,206 @@
     }
    ],
    "service": "rfp-bid-response",
-   "guide": "outsource-rfp-response",
    "work": "RFP and bid response",
    "cta": "Good Remedy can map requirements, assemble approved material, prepare the draft and identify open items. Your authorized people keep the final submission decision.",
-   "footer": "General preparation aid based on your answers. It is not legal or procurement advice, an eligibility determination or approval to submit. The questions are informed by federal solicitation guidance (FAR subpart 15.2), but the actual solicitation and applicable rules govern, and private, state and local RFPs differ."
+   "footer": "General preparation aid based on your answers. It is not legal or procurement advice, an eligibility determination or approval to submit. The questions are informed by federal solicitation guidance (FAR subpart 15.2), but the actual solicitation and applicable rules govern, and private, state and local RFPs differ.",
+   "copy": {
+    "incomplete-heading": "Assessment incomplete.",
+    "incomplete-text": "Finish the questions or use the partial action list.",
+    "incomplete-critical": "",
+    "critical-heading": "Important prerequisites or release decisions remain unresolved.",
+    "critical-text": "Resolve these first. The response should not be treated as ready for submission while they are open.",
+    "other-heading": "Preparation work remains.",
+    "other-text": "The actions below identify the missing coordination, evidence or response work.",
+    "clear-heading": "Your answers identify no outstanding checklist items.",
+    "clear-text": "Confirm the exact response against the solicitation with your authorized reviewers before submitting.",
+    "critical-list": "Resolve first",
+    "other-list": "Preparation work",
+    "unanswered-list": "Not yet answered",
+    "status-notyet": "not yet",
+    "status-unsure": "unsure",
+    "note": "This reflects your own answers only. Items listed as open stay open until they are resolved, and the final completeness check and release decision still apply. It is not a compliance or submission approval."
+   },
+   "links": {
+    "FAR subpart 15.2": "https://www.acquisition.gov/far/subpart-15.2"
+   },
+   "related": [
+    [
+     "The RFP response service",
+     "/business-services/rfp-bid-response/"
+    ],
+    [
+     "Guide: When does it make sense to outsource an RFP response?",
+     "/business-services/guides/outsource-rfp-response/"
+    ]
+   ],
+   "service_button": "RFP response service",
+   "cta_heading": "Need help preparing the response?",
+   "cta_label": "Discuss your RFP",
+   "cta_eyebrow": "RFP and bid response"
+  },
+  "crm-data-quality-assessment": {
+   "source": "Operating Hub, Social Content row 16, GR-GROWTH-20261210-CRM-02 (GPT draft v0.1), reviewed by Claude Dec 10",
+   "title": "CRM Data Quality Assessment",
+   "eyebrow": "Free assessment · CRM cleanup",
+   "h1": "What needs cleaning up in your CRM?",
+   "answer": "A cleaner-looking database is not necessarily a more reliable one. Start with the business work your CRM must support, identify the record problems, and separate corrections you can make safely from decisions that need an owner. Use this assessment to form a cleanup plan before a migration, automation rollout or reporting improvement. No upload or sign-in required.",
+   "meta_description": "Identify CRM duplicates, missing fields, stale ownership and cleanup risks. Get a practical action list for controlled CRM cleanup or migration without uploading customer records.",
+   "instructions": "Choose Yes if it has been checked and is satisfactory, Not yet for a known gap, or Unsure if it has not been checked or the evidence is unclear. Your answers stay in this browser and are not sent anywhere. This is a self-assessment, not a scan of your records.",
+   "questions": [
+    {
+     "label": "Purpose and rules",
+     "q": "Have you defined the business use, record types in scope, required fields and what counts as acceptable data?",
+     "action": "Establish the intended use and client-approved rules before profiling.",
+     "action_notyet": "Establish the intended use and client-approved rules before profiling.",
+     "action_unsure": "Confirm the scope and rules with the record owner.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Baseline",
+     "q": "Do you have a current, authorized export or baseline of the records in scope, including stable record IDs and counts?",
+     "action": "Create a protected, dated baseline with record IDs, counts and scope.",
+     "action_notyet": "Create a protected, dated baseline with record IDs, counts and scope.",
+     "action_unsure": "Verify access, the snapshot date and coverage.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Duplicate candidates",
+     "q": "Have potential duplicates been identified using relevant matching rules, and checked for different companies, people or business units that only look similar?",
+     "action": "Create a candidate register with record IDs and match reasons, and review ambiguous matches. A match is not proof of identity.",
+     "action_notyet": "Create a candidate register with record IDs and match reasons, and review ambiguous matches. A match is not proof of identity.",
+     "action_unsure": "Sample the records and verify the matching rules. A match is not proof of identity.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Required fields",
+     "q": "Have missing or invalid business-critical fields been identified using the approved rules?",
+     "action": "Profile missing and invalid values by field and record type, and assign evidence-based fixes. Completeness is not accuracy.",
+     "action_notyet": "Profile missing and invalid values by field and record type, and assign evidence-based fixes. Completeness is not accuracy.",
+     "action_unsure": "Check a bounded sample, then measure against the actual data. Completeness is not accuracy.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Formats and values",
+     "q": "Are field formats, permitted values and lifecycle or stage combinations consistent with the agreed rules?",
+     "action": "Define and test reversible normalization and mapping rules; set ambiguous values aside for review.",
+     "action_notyet": "Define and test reversible normalization and mapping rules; set ambiguous values aside for review.",
+     "action_unsure": "Inspect common formats and conflicting values.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Currency and ownership",
+     "q": "Have stale records, ownership conflicts and inconsistent status been reviewed against actual business activity?",
+     "action": "Create registers of stale or incomplete records and ownership conflicts; route uncertain assignments to owners. Age alone is not a reason to delete.",
+     "action_notyet": "Create registers of stale or incomplete records and ownership conflicts; route uncertain assignments to owners. Age alone is not a reason to delete.",
+     "action_unsure": "Confirm the last relevant activity and the ownership rules. Age alone is not a reason to delete.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Relationships and restrictions",
+     "q": "Have account, contact and deal relationships, opt-outs, suppression, and access and retention restrictions been accounted for before changes?",
+     "action": "Map the dependencies and restrictions and preserve them through cleanup and migration. A merge or import must never revive a suppressed contact.",
+     "action_notyet": "Map the dependencies and restrictions and preserve them through cleanup and migration. A merge or import must never revive a suppressed contact.",
+     "action_unsure": "Check the affected records and policies. A merge or import must never revive a suppressed contact.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Source of truth",
+     "q": "For conflicting fields, do you know which approved source or decision owner governs the value?",
+     "action": "Build a field conflict register and settle source priority with the owners. Do not fill gaps with invented enrichment.",
+     "action_notyet": "Build a field conflict register and settle source priority with the owners. Do not fill gaps with invented enrichment.",
+     "action_unsure": "Investigate conflicts rather than overwrite them. Do not fill gaps with invented enrichment.",
+     "critical": false,
+     "na": false
+    },
+    {
+     "label": "Change authority",
+     "q": "Is there an authorized owner and an agreed review process for proposed merges, deactivations, deletions and reassignments?",
+     "action": "Keep those actions proposed only until they are approved.",
+     "action_notyet": "Keep those actions proposed only until they are approved.",
+     "action_unsure": "Verify the actual authority, the scope of approval and any current restrictions.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Test and recovery",
+     "q": "Have intended changes been tested on a bounded copy or sample, with a recoverable baseline and a documented recovery plan suited to the CRM?",
+     "action": "Run a non-destructive test and establish recovery before any production change. Do not assume every merge can be undone.",
+     "action_notyet": "Run a non-destructive test and establish recovery before any production change. Do not assume every merge can be undone.",
+     "action_unsure": "Inspect the test results and the actual recovery capability. Do not assume every merge can be undone.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Reconciliation",
+     "q": "Can you show what changed, what did not, what remains unresolved, and how counts, critical values and relationships reconcile after the cleanup?",
+     "action": "Define the before-and-after reconciliation and change log, and test them on the sample.",
+     "action_notyet": "Define the before-and-after reconciliation and change log, and test them on the sample.",
+     "action_unsure": "Inspect actual record IDs, counts and relationships, not a successful import message.",
+     "critical": true,
+     "na": false
+    },
+    {
+     "label": "Preventing recurrence",
+     "q": "Have owners agreed how new records will be validated and how future exceptions and corrections will be handled?",
+     "action": "Agree entry standards, an owner and a review process; separate recurring failures from one-time cleanup.",
+     "action_notyet": "Agree entry standards, an owner and a review process; separate recurring failures from one-time cleanup.",
+     "action_unsure": "Check the operating process. A one-time cleanup does not guarantee future quality.",
+     "critical": true,
+     "na": false
+    }
+   ],
+   "copy": {
+    "incomplete-heading": "Assessment incomplete.",
+    "incomplete-text": "Finish the questions or use the partial action list.",
+    "incomplete-critical": "Resolve these prerequisites before applying changes.",
+    "critical-heading": "Cleanup prerequisites remain unresolved.",
+    "critical-text": "Resolve these before any merge, deletion, reassignment or import.",
+    "other-heading": "Cleanup work remains.",
+    "other-text": "The actions below identify the profiling, rules and review work still needed.",
+    "clear-heading": "Your answers identify no outstanding checklist items.",
+    "clear-text": "This does not establish record accuracy or authorize changes. Validate the actual records and the exact proposed changes with your owners.",
+    "critical-list": "Resolve first",
+    "other-list": "Cleanup work",
+    "unanswered-list": "Not yet answered",
+    "status-notyet": "known gap",
+    "status-unsure": "not yet checked",
+    "note": "This assessment does not inspect your CRM. Missing, invalid or duplicate rates require defined rules, denominators and actual record profiling. A proposed merge is not an applied or accepted change."
+   },
+   "service": "crm-cleanup",
+   "work": "CRM cleanup",
+   "footer": "General self-assessment based on your answers; it does not inspect any records. Background reading: the UK Government Data Quality Framework (general data quality dimensions, not a binding CRM standard), and vendor guidance on duplicate detection and data quality tools from Microsoft and HubSpot (examples only, not an endorsement; features vary by product and plan).",
+   "links": {
+    "UK Government Data Quality Framework": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework-guidance",
+    "duplicate detection": "https://learn.microsoft.com/en-us/power-platform/admin/detect-duplicate-records",
+    "data quality tools": "https://knowledge.hubspot.com/data-management/use-data-quality-tools"
+   },
+   "related": [
+    [
+     "The CRM cleanup service",
+     "/business-services/crm-cleanup/"
+    ],
+    [
+     "The data migration and reconciliation service",
+     "/business-services/data-migration-cleanup/"
+    ],
+    [
+     "Guide: Clean the CRM before you migrate it",
+     "/business-services/guides/crm-cleanup-before-migration/"
+    ]
+   ],
+   "service_button": "CRM cleanup service",
+   "cta_eyebrow": "CRM cleanup",
+   "cta_heading": "Need help with the cleanup?",
+   "cta_label": "Discuss your CRM cleanup",
+   "cta": "Good Remedy can profile an authorized CRM export, normalize approved fields, prepare duplicate and exception registers, propose changes for your review, and return a reconciled cleanup file or an agreed applied change set. No records are silently merged, deleted or reassigned. Scope and price are agreed after reviewing a sample. Please do not send customer records through the inquiry form."
   }
  }
 }

@@ -172,7 +172,7 @@ def service_page(slug):
                'decision owners, and a result you can inspect.</p>'
              + "<h2>Related</h2><p>" + "<br>".join(f'<a href="/business-services/{o}/">{e(SERVICES[o][0])}</a>' for o in related)
              + (f'<br><a href="/business-services/guides/{guide}/">Guide: {e(C["service_guides"][guide]["h1"])}</a>' if guide else "")
-             + "".join(f'<br><a href="/business-services/guides/{k}/">Free checklist: {e(t["title"])}</a>'
+             + "".join(f'<br><a href="/business-services/guides/{k}/">Free tool: {e(t["title"])}</a>'
                        for k, t in C.get("tools", {}).items() if t["service"] == slug)
              + '<br><a href="/business-services/">All business services</a></p></aside>')
     main = (hero([("Business services", "/business-services/"), (name, None)], f"Business service · {group}", s["h1"],
@@ -307,6 +307,7 @@ TOOL_CSS = """<style>
 
 
 def tool_page(slug):
+    """An interactive checklist. Logic is shared (assets/readiness-check.js); copy and questions come from the inventory."""
     t = C["tools"][slug]
     path = f"/business-services/guides/{slug}/"
     from urllib.parse import quote
@@ -315,38 +316,41 @@ def tool_page(slug):
     for i, q in enumerate(t["questions"], 1):
         opts = [("yes", "Yes"), ("notyet", "Not yet"), ("unsure", "Unsure")] + ([("na", "N/A, confirmed none apply")] if q["na"] else [])
         radios = "".join(f'<label><input type="radio" name="q{i}" value="{v}"> {e(l)}</label>' for v, l in opts)
-        fields += (f'<fieldset data-question data-number="{i:02d}" data-label="{e(q["label"])}" data-action="{e(q["action"])}"'
+        acts = "".join(f' data-action-{k}="{e(q["action_" + k])}"' for k in ("notyet", "unsure") if q.get("action_" + k))
+        fields += (f'<fieldset data-question data-number="{i:02d}" data-label="{e(q["label"])}" data-action="{e(q["action"])}"{acts}'
                    + (" data-critical" if q["critical"] else "")
                    + f'><legend>{i:02d} · {e(q["label"])}</legend><p class="q-text">{e(q["q"])}</p><div class="choices">{radios}</div></fieldset>')
-    guide = C["service_guides"][t["guide"]]["h1"]
+    copy_attrs = "".join(f' data-copy-{k}="{e(v)}"' for k, v in t["copy"].items())
+    footer = e(t["footer"])
+    for text, url in t.get("links", {}).items():
+        footer = footer.replace(e(text), f'<a href="{e(url)}" rel="noopener">{e(text)}</a>', 1)
+    related = " · ".join(f'<a href="{href}">{e(label)}</a>' for label, href in t["related"])
     main = (hero([("Business service guides", "/business-services/guides/"), (t["title"], None)], t["eyebrow"], t["h1"], t["answer"],
                  f'<a class="button button-primary" href="#check">Start the checklist</a>'
-                 f'<a class="button button-quiet" href="/business-services/{t["service"]}/">RFP response service</a>')
+                 f'<a class="button button-quiet" href="/business-services/{t["service"]}/">{e(t["service_button"])}</a>')
             + f'''
 <section class="section section-white" id="check">
   <div class="shell service-layout">
     <aside class="readiness-result" data-readiness-result aria-live="polite"></aside>
     <div><p class="eyebrow dark-eyebrow">The checklist</p><p>{e(t["instructions"])}</p>
-      <form class="readiness-form" data-readiness>
+      <form class="readiness-form" data-readiness{copy_attrs}>
         <div class="readiness-bar"><span data-readiness-progress aria-live="polite"></span><button type="button" data-readiness-print>Print or save</button><button type="reset">Reset</button></div>
         {fields}
       </form>
-      <p class="readiness-note">{e(t["footer"]).replace("FAR subpart 15.2", '<a href="https://www.acquisition.gov/far/subpart-15.2" rel="noopener">FAR subpart 15.2</a>')}</p>
+      <p class="readiness-note">{footer}</p>
     </div>
   </div>
 </section>
 '''
-            + footer_cta("RFP and bid response", "Need help preparing the response?", t["cta"],
-                         f'<a class="button button-primary" href="{cta_href}">Discuss your RFP</a>'
-                         f'<p style="margin-top:18px"><a href="/business-services/{t["service"]}/">The RFP response service</a> · '
-                         f'<a href="/business-services/guides/{t["guide"]}/">Guide: {e(guide)}</a></p>'))
+            + footer_cta(t["cta_eyebrow"], t["cta_heading"], t["cta"],
+                         f'<a class="button button-primary" href="{cta_href}">{e(t["cta_label"])}</a>'
+                         f'<p style="margin-top:18px">{related}</p>'))
     ld = [{"@type": "WebPage", "name": t["title"], "description": t["meta_description"], "url": SITE + path,
            "publisher": {"@id": f"{SITE}/#organization"}}]
     out = page(path, f"{t['title']} | Good Remedy", t["meta_description"], ld, main)
     f = ROOT / path.strip("/") / "index.html"
     f.write_text(f.read_text().replace("</head>", TOOL_CSS + "\n</head>").replace("</body>", '<script src="/assets/readiness-check.js" defer></script>\n</body>'))
     return out
-
 
 def sitemap(built, today="2026-12-10"):
     """Keep the corporate entries, replace the acquisition entries with the pages just built."""

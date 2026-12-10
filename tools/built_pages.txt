@@ -18,6 +18,7 @@
 /business-services/guides/outsourced-order-management/
 /business-services/guides/supplier-onboarding-outsourcing/
 /business-services/guides/rfp-response-readiness/
+/business-services/guides/crm-data-quality-assessment/
 /guides/
 /guides/ai-customer-onboarding/
 /guides/ai-implementation-partners/

@@ -1,22 +1,26 @@
-/* Readiness checklist: answers stay in the page. No storage, no network. */
+/* Readiness and assessment checklists: answers stay in the page. No storage, no network.
+   Copy comes from data-* attributes on the form, so each checklist is configured in the content inventory. */
 (function () {
   var form = document.querySelector('[data-readiness]');
   if (!form) return;
   var items = Array.prototype.slice.call(form.querySelectorAll('[data-question]'));
   var out = document.querySelector('[data-readiness-result]');
   var progress = document.querySelector('[data-readiness-progress]');
+  var copy = function (name) { return form.getAttribute('data-copy-' + name) || ''; };
 
   function answer(item) {
     var checked = item.querySelector('input:checked');
     return checked ? checked.value : '';
   }
 
-  function li(item, prefix) {
+  function li(item, status) {
     var el = document.createElement('li');
     var strong = document.createElement('strong');
-    strong.textContent = item.getAttribute('data-number') + '. ' + item.getAttribute('data-label') + (prefix ? ' (' + prefix + ')' : '');
+    var label = status ? copy('status-' + status) : '';
+    strong.textContent = item.getAttribute('data-number') + '. ' + item.getAttribute('data-label') + (label ? ' (' + label + ')' : '');
     el.appendChild(strong);
-    el.appendChild(document.createTextNode(' ' + item.getAttribute('data-action')));
+    var action = status ? (item.getAttribute('data-action-' + status) || item.getAttribute('data-action')) : item.getAttribute('data-action');
+    el.appendChild(document.createTextNode(' ' + action));
     return el;
   }
 
@@ -33,41 +37,40 @@
     return wrap;
   }
 
+  function para(text, className) {
+    if (!text) return null;
+    var p = document.createElement('p');
+    if (className) p.className = className;
+    p.textContent = text;
+    return p;
+  }
+
   function update() {
     var unanswered = [], critical = [], other = [], answered = 0;
     items.forEach(function (item) {
       var a = answer(item);
       if (!a) { unanswered.push(item); return; }
       answered += 1;
-      if (a === 'notyet' || a === 'unsure') {
-        var label = a === 'notyet' ? 'not yet' : 'unsure';
-        (item.hasAttribute('data-critical') ? critical : other).push(li(item, label));
-      }
+      if (a === 'notyet' || a === 'unsure') (item.hasAttribute('data-critical') ? critical : other).push(li(item, a));
     });
     progress.textContent = answered + ' of ' + items.length + ' answered';
-    var heading, text;
+    var heading, text, extra = '';
     if (unanswered.length) {
-      heading = 'Assessment incomplete.';
-      text = 'Finish the questions or use the partial action list.';
+      heading = copy('incomplete-heading'); text = copy('incomplete-text');
+      if (critical.length) extra = copy('incomplete-critical');
     } else if (critical.length) {
-      heading = 'Important prerequisites or release decisions remain unresolved.';
-      text = 'Resolve these first. The response should not be treated as ready for submission while they are open.';
+      heading = copy('critical-heading'); text = copy('critical-text');
     } else if (other.length) {
-      heading = 'Preparation work remains.';
-      text = 'The actions below identify the missing coordination, evidence or response work.';
+      heading = copy('other-heading'); text = copy('other-text');
     } else {
-      heading = 'Your answers identify no outstanding checklist items.';
-      text = 'Confirm the exact response against the solicitation with your authorized reviewers before submitting.';
+      heading = copy('clear-heading'); text = copy('clear-text');
     }
     out.innerHTML = '';
     var h = document.createElement('h2'); h.textContent = heading; out.appendChild(h);
-    var p = document.createElement('p'); p.textContent = text; out.appendChild(p);
-    [list('Resolve first', critical), list('Preparation work', other),
-     list('Not yet answered', unanswered.map(function (i) { return li(i, ''); }))].forEach(function (n) { if (n) out.appendChild(n); });
-    var note = document.createElement('p');
-    note.className = 'readiness-note';
-    note.textContent = 'This reflects your own answers only. Items listed as open stay open until they are resolved, and the final completeness check and release decision still apply. It is not a compliance or submission approval.';
-    out.appendChild(note);
+    [para(text), para(extra),
+     list(copy('critical-list'), critical), list(copy('other-list'), other),
+     list(copy('unanswered-list'), unanswered.map(function (i) { return li(i, ''); })),
+     para(copy('note'), 'readiness-note')].forEach(function (n) { if (n) out.appendChild(n); });
   }
 
   form.addEventListener('change', update);
