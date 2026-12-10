@@ -331,7 +331,7 @@ def tool_page(slug):
         <div class="readiness-bar"><span data-readiness-progress aria-live="polite"></span><button type="button" data-readiness-print>Print or save</button><button type="reset">Reset</button></div>
         {fields}
       </form>
-      <p class="readiness-note">{e(t["footer"])}</p>
+      <p class="readiness-note">{e(t["footer"]).replace("FAR subpart 15.2", '<a href="https://www.acquisition.gov/far/subpart-15.2" rel="noopener">FAR subpart 15.2</a>')}</p>
     </div>
   </div>
 </section>
