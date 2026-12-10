@@ -1,0 +1,31 @@
+# Good Remedy
+
+> Good Remedy is the operating layer for business AI. Clients engage it for defined, finished results: written reviews of AI-assisted work, repair of AI workflows that fail, one business operation put into real use, and bounded business services such as B2B appointment setting, RFP responses, contract and lease abstraction, SOP documentation and data cleanup. Based in New Jersey, United States. Contact: hello@grmove.com, (917) 554 5582.
+
+Scope, result, boundary and price are agreed in writing before work begins. Good Remedy does not provide legal, medical, regulatory, financial or other professional approval.
+
+## AI operations
+
+- [Managed pilot](https://grmove.com/transformation-implementation/): one recurring business operation put into real use, scoped and priced after a first conversation.
+- [AI work review](https://grmove.com/ai-work-review/): Quick Readout ($750, three business days) or Diligence Readout ($3,500, five business days) of one piece of AI-assisted work.
+- [AI workflow repair](https://grmove.com/ai-workflow-repair/): diagnosis first; repair scoped and priced separately.
+- [Platform](https://grmove.com/platform/): the managed software platform behind the work.
+- [Implementation partners](https://grmove.com/partners/): for MSPs, AI consultants and integrators.
+
+## Business services
+
+- [All business services](https://grmove.com/business-services/)
+- [B2B appointment setting](https://grmove.com/business-services/b2b-appointment-setting/)
+- [RFP and bid response](https://grmove.com/business-services/rfp-bid-response/)
+- [Contract abstraction](https://grmove.com/business-services/contract-abstraction/)
+- [Lease abstraction and critical dates](https://grmove.com/business-services/lease-abstraction-critical-dates/)
+- [SOP and process documentation](https://grmove.com/business-services/sop-process-documentation/)
+- [CRM cleanup](https://grmove.com/business-services/crm-cleanup/)
+- [Vendor master cleanup](https://grmove.com/business-services/vendor-master-cleanup/)
+- [Data migration and reconciliation](https://grmove.com/business-services/data-migration-cleanup/)
+- [Ecommerce catalog cleanup](https://grmove.com/business-services/ecommerce-catalog-management/)
+
+## Guides
+
+- [Practical AI guides](https://grmove.com/guides/)
+- [Business service buyer guides](https://grmove.com/business-services/guides/)

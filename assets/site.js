@@ -23,6 +23,7 @@
     const submit = form.querySelector('button[type="submit"]');
     const endpoint = (form.getAttribute('data-endpoint') || '').trim();
     const params = new URLSearchParams(window.location.search);
+    const work = params.get('work'); if (work && form.elements.operation && !form.elements.operation.value) form.elements.operation.value = work.slice(0, 200);
     ['interest', 'role'].forEach(function (name) { const value = params.get(name); const field = form.elements[name]; if (value && field && Array.prototype.some.call(field.options, function (o) { return o.value === value; })) field.value = value; });
     const attribution = { page: window.location.pathname, referrer: document.referrer ? document.referrer.slice(0, 300) : '', utm_source: params.get('utm_source') || '', utm_medium: params.get('utm_medium') || '', utm_campaign: params.get('utm_campaign') || '', ref: params.get('ref') || '' };
     const label = function (name) { const field = form.elements[name]; return field && field.options ? field.options[field.selectedIndex].text : ''; };

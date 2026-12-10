@@ -1,0 +1,1689 @@
+{
+ "source": "Retired grmove.com pages at 23e6bad^ (before 2026-10-24), extracted 2026-12-10; reviewed and edited where noted in tools/README.md",
+ "services": {
+  "b2b-appointment-setting": {
+   "source_path": "business-services/b2b-appointment-setting/index.html",
+   "eyebrow": "Good Remedy / Run the back office",
+   "h1": "B2B Email Appointment Setting and Outbound Sales Support",
+   "answer": "If your closers have room but prospecting is inconsistent, we run the outbound function: build the list, send the messages, handle replies and put qualified conversations on the calendar.",
+   "meta_description": "Good Remedy runs B2B outbound email from target definition through reply handling and qualified meetings on the calendar.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Define the ICP and what counts as a qualified meeting",
+        "Build and verify account and contact lists",
+        "Write and operate email sequences",
+        "Triage replies and ask the minimum useful qualification questions",
+        "Book, confirm and track meetings and no-shows"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "B2B service firms with a clear offer",
+        "Small software companies with closers but limited prospecting coverage",
+        "Implementation, consulting and professional-services firms testing a market"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Product or service facts and exclusions",
+        "Target account and buyer definition",
+        "Client-approved sending infrastructure",
+        "Calendar access and a written qualified-meeting definition"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The customer gets a clean disposition trail from target through reply, qualification, meeting booked, meeting held or disqualified, plus a weekly operating report."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "We do not invent personalization, customer proof or product claims, and we do not guarantee a number of meetings or sales. No-show and out-of-criteria meetings are not billed as held qualified meetings."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Do you cold call?",
+       "a": "The service is email-based. Cold calling, paid media and automated LinkedIn messaging are outside the base scope."
+      },
+      {
+       "q": "What counts as a qualified meeting?",
+       "a": "The account must fit the agreed ICP, the attendee must be an agreed buyer or legitimate influencer, they must know why the meeting is happening, and the meeting must actually occur."
+      },
+      {
+       "q": "Who owns the sales call?",
+       "a": "The client does. Good Remedy runs the prospecting and scheduling function unless a broader sales engagement is separately agreed."
+      }
+     ]
+    }
+   ]
+  },
+  "rfp-bid-response": {
+   "source_path": "business-services/rfp-bid-response/index.html",
+   "eyebrow": "Good Remedy / Finish the work",
+   "h1": "Outsourced RFP and Bid Response Writing and Assembly",
+   "answer": "The valuable part of an RFP response is not making prose sound polished. It is answering every requirement with facts the company can stand behind and knowing what is still missing before submission.",
+   "meta_description": "Good Remedy turns an RFP plus client source material into a submission-ready response packet with compliance matrix and missing-item register.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Build solicitation requirement matrix and compliance checklist",
+        "Inventory source material and required attachments",
+        "Draft response narrative from client-approved facts",
+        "Surface missing evidence, answers and forms",
+        "Run final completeness review and one revision round"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Professional-services firms without a full proposal team",
+        "Government contractors with proposal overflow",
+        "B2B companies facing an occasional high-value RFP"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Solicitation and amendments",
+        "Approved company boilerplate/source material",
+        "Past performance and personnel information the client is authorized to use",
+        "Pricing and final-representation owner"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The response packet is organized against the solicitation, missing items are explicit, required attachments are accounted for and the client can make the final submission decision."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "We do not invent past performance, certifications, staff qualifications, pricing, legal representations or references, and we do not guarantee an award."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Do you submit the proposal?",
+       "a": "The base service returns a submission-ready packet. Submission can be supported where the portal and client authority permit it."
+      },
+      {
+       "q": "Who owns pricing?",
+       "a": "The client. Good Remedy can place approved pricing into the response but does not independently determine commercial terms."
+      },
+      {
+       "q": "Can you work from an existing content library?",
+       "a": "Yes. A clean source library makes the response faster and reduces unsupported claims."
+      }
+     ]
+    }
+   ]
+  },
+  "contract-abstraction": {
+   "source_path": "business-services/contract-abstraction/index.html",
+   "eyebrow": "Good Remedy / Finish the work",
+   "h1": "Contract Abstraction and Key-Term Extraction for Business Teams",
+   "answer": "Important contract facts are often trapped in PDFs that operations, finance and account teams repeatedly reread. We turn the agreed field set into a structured record and flag what needs human review.",
+   "meta_description": "Good Remedy turns business agreements into structured abstracts of key dates, obligations, notice terms, commercial fields and review flags.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Confirm the abstraction field set and document population",
+        "Extract parties, dates, renewal and notice terms, commercial fields and other agreed facts",
+        "Cite the source location for material extracted terms",
+        "Flag conflicts, missing pages, unclear language and amendment dependencies",
+        "Deliver a structured register plus review exceptions"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Operations or finance teams with contract backlogs",
+        "Companies preparing migrations, renewals or diligence",
+        "Teams that need a consistent contract register without asking lawyers to re-key business fields"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Executed agreements and relevant amendments",
+        "The business fields the client wants abstracted",
+        "Existing contract register or identifiers where available",
+        "Named reviewer for ambiguous or legally sensitive terms"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "Every admitted agreement has either a completed abstraction tied to the source or a named exception explaining why a field requires client or legal review."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "Good Remedy does not provide legal advice, determine enforceability, resolve contract ambiguity, negotiate terms or replace counsel. The abstraction records what the source says and flags where interpretation is required."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Can you abstract amendments too?",
+       "a": "Yes. The amendment relationship must be identified so the final record reflects the document set rather than one isolated PDF."
+      },
+      {
+       "q": "Do you interpret legal terms?",
+       "a": "No. We extract and organize source-grounded information and flag terms that require legal interpretation."
+      },
+      {
+       "q": "What format do you deliver?",
+       "a": "A structured register agreed at intake, plus source references and a review-exception list."
+      }
+     ]
+    }
+   ]
+  },
+  "lease-abstraction-critical-dates": {
+   "source_path": "business-services/lease-abstraction-critical-dates/index.html",
+   "eyebrow": "Good Remedy / Clean up the work",
+   "h1": "Commercial Lease Abstraction and Critical Date Tracking",
+   "answer": "The point of a lease abstract is not to make the document shorter. It is to put the business terms and notice dates where the operator can actually use them, with a path back to the source.",
+   "meta_description": "Good Remedy turns commercial leases and amendments into clean abstracts with critical dates and source references.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Extract parties, premises, term and rent schedule",
+        "Capture options, notice windows and critical dates",
+        "Extract CAM/opex, tax, insurance and requested business clauses",
+        "Reconcile amendments to the base lease",
+        "Return a source-linked abstract and critical-date register"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Property managers and occupiers with lease backlogs",
+        "Acquisition teams reviewing multiple leases",
+        "Real-estate teams that need critical dates out of PDFs and into an operating register"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Executed lease",
+        "All amendments and relevant exhibits",
+        "Agreed abstract field set"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The deliverable is a reconciled abstract plus critical-date register with source page or clause references and named ambiguities."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "Good Remedy extracts and reconciles what the documents say. We do not provide legal interpretation, and contradictory or ambiguous provisions are flagged rather than guessed."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Can you use our existing abstract template?",
+       "a": "Yes. We can work to an agreed field set or provide a standard operational abstract."
+      },
+      {
+       "q": "Do you reconcile amendments?",
+       "a": "Yes. The abstract should reflect the current document set, not only the original lease."
+      },
+      {
+       "q": "Is this legal advice?",
+       "a": "No. Ambiguity and conflicts are surfaced for the client or counsel to decide."
+      }
+     ]
+    }
+   ]
+  },
+  "sop-process-documentation": {
+   "source_path": "business-services/sop-process-documentation/index.html",
+   "eyebrow": "Good Remedy / Finish the work",
+   "h1": "SOP Writing and Business Process Documentation Service",
+   "answer": "The useful SOP is not a prettier description of the happy path. It lets another person run the work, recognize an exception and know when a decision belongs to someone else.",
+   "meta_description": "Good Remedy turns how a team actually works into clear SOPs with decisions, exceptions, roles and handoffs.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Review existing notes, recordings, forms and source material",
+        "Capture the current process through guided review where needed",
+        "Document steps, decisions, exceptions, roles and handoffs",
+        "Produce checklist versions where useful",
+        "Run one revision round against client reality"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Operations teams relying on tribal knowledge",
+        "Growing companies onboarding new staff",
+        "Teams preparing automation or handoff work"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Existing process material",
+        "Access to the people who actually run the work where gaps remain",
+        "Current forms/systems and decision owners",
+        "Qualified review for regulated, licensed or safety-critical content"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The procedure is usable by someone who was not in the drafting conversation and names the places where judgment or escalation remains necessary."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "Good Remedy does not invent legal, clinical, safety, regulatory or technical requirements. Those controls must come from authoritative sources or qualified client experts."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Can you start from a screen recording?",
+       "a": "Yes. Recordings, notes, forms and existing documents can all be useful source material."
+      },
+      {
+       "q": "Do you redesign the process too?",
+       "a": "The base package documents the current work and surfaces contradictions. Process redesign can be scoped separately."
+      },
+      {
+       "q": "What makes the SOP different from AI-generated instructions?",
+       "a": "The procedure is grounded in admitted source material, names decisions and exceptions, and is reviewed against the actual operating process."
+      }
+     ]
+    }
+   ]
+  },
+  "crm-cleanup": {
+   "source_path": "business-services/crm-cleanup/index.html",
+   "eyebrow": "Good Remedy / Clean up the work",
+   "h1": "CRM Data Cleanup, Deduplication and Hygiene Service",
+   "answer": "Bad CRM data makes every downstream workflow harder: reporting, territories, outbound, automation and migration. We produce a controlled cleanup instead of another bulk overwrite.",
+   "meta_description": "Good Remedy cleans CRM data by identifying duplicates, stale records, bad fields, ownership problems and review-required records.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Profile record quality and duplicate patterns",
+        "Normalize client-approved fields",
+        "Build stale/incomplete and ownership-inconsistency registers",
+        "Propose merges/deactivations for client approval",
+        "Return before/after reconciliation and change log"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "RevOps and Sales Ops teams with accumulated CRM debt",
+        "Companies preparing a CRM migration or automation rollout",
+        "Small teams that need a one-time cleanup without a consulting project"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "CRM export or authorized access",
+        "Client definitions for active/stale and ownership rules",
+        "Source-of-truth fields where conflicts exist",
+        "Approval owner for merge/deactivation changes"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The client receives an approved cleanup file or applied change set plus a reconciliation showing what changed, what did not and what still needs judgment."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "No record is silently deleted, merged or reassigned, and no missing contact/company facts are invented."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Do you enrich missing data?",
+       "a": "Only with a separately approved source/tool and clear cost. The base cleanup does not invent or silently purchase new contact data."
+      },
+      {
+       "q": "Can you work directly in our CRM?",
+       "a": "Yes where authorized, but destructive changes remain gated by client-approved rules."
+      },
+      {
+       "q": "Should cleanup happen before migration?",
+       "a": "Usually, yes. A migration is a good time to stop carrying duplicate and stale records into the destination system."
+      }
+     ]
+    }
+   ]
+  },
+  "vendor-master-cleanup": {
+   "source_path": "business-services/vendor-master-cleanup/index.html",
+   "eyebrow": "Good Remedy / Clean up the work",
+   "h1": "Vendor Master Data Cleanup and Deduplication Service",
+   "answer": "Vendor master problems create AP problems later. We build the clean-up file, reconcile candidates to source records and keep destructive changes under client approval.",
+   "meta_description": "Good Remedy cleans vendor masters by finding duplicates, stale records, missing data and records that need controlled review.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Detect duplicates and near-duplicates",
+        "Normalize names, addresses and identifiers",
+        "Build inactive/dormant candidate register",
+        "Identify missing required fields and documents",
+        "Return a proposed merge/deactivation file with a source-linked change log"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Finance teams with years of accumulated vendor records",
+        "Companies preparing ERP or AP-system changes",
+        "AP teams seeing duplicate vendors and stale records"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Vendor master export",
+        "Client merge/deactivation rules",
+        "Available tax/document source records",
+        "Named approval owner for final changes"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The client receives a reconciled cleanup proposal with every merge, deactivation and unresolved issue visible before changes are applied."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "Good Remedy never changes bank details and does not silently merge, delete or deactivate vendor records."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Do you make the changes in our ERP?",
+       "a": "The base service produces the approved change file. Direct system changes can be added only with explicit scope and authority."
+      },
+      {
+       "q": "Do you verify bank accounts?",
+       "a": "No. Bank-detail verification and changes remain under the client’s secure controls."
+      },
+      {
+       "q": "Why do this before a migration?",
+       "a": "Moving dirty master data simply recreates the same duplicates and stale records in the new system."
+      }
+     ]
+    }
+   ]
+  },
+  "data-migration-cleanup": {
+   "source_path": "business-services/data-migration-cleanup/index.html",
+   "eyebrow": "Good Remedy / Clean up the work",
+   "h1": "Business Data Migration, Cleanup and Reconciliation Service",
+   "answer": "A migration is not successful because the destination accepted the file. It is successful when the right records, fields and relationships arrived and the client can reconcile the result.",
+   "meta_description": "Good Remedy cleans, maps and moves business data between systems with test batches and reconciliation before cutover.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Profile source data and build field map",
+        "Normalize, dedupe and surface conflicts",
+        "Document client-approved transformation rules",
+        "Run a test batch and reconciliation",
+        "Stage the migration and verify the imported result"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Companies moving CRM or operations data between systems",
+        "Teams consolidating spreadsheets and legacy exports",
+        "Businesses that need a controlled migration without a large integration project"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Source export or authorized source access",
+        "Destination field/schema information",
+        "Client-approved mapping rules",
+        "Test environment or safe import path where available"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The client receives source-to-destination mapping, reconciliation evidence, exception register and a verified post-import result."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "No live cutover occurs before mapping/test approval, no destructive source changes are made and unsupported destination fields are not silently discarded."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Do you build custom integrations?",
+       "a": "The service is a bounded migration and cleanup engagement. Custom engineering or multi-system integration can be separately scoped."
+      },
+      {
+       "q": "What happens before the full import?",
+       "a": "We run a test batch and reconcile the destination result before the client approves the next movement."
+      },
+      {
+       "q": "Do you keep the source data?",
+       "a": "The source export is preserved through sign-off so the migration can be checked against what was actually provided."
+      }
+     ]
+    }
+   ]
+  },
+  "ecommerce-catalog-management": {
+   "source_path": "business-services/ecommerce-catalog-management/index.html",
+   "eyebrow": "Good Remedy / Clean up the work",
+   "h1": "Ecommerce Product Catalog Cleanup and Management",
+   "answer": "Catalog errors look small until they break search, variants, marketplaces and reporting. We turn the catalog into a maintained operating asset instead of a pile of one-off fixes.",
+   "meta_description": "Good Remedy cleans and maintains ecommerce product catalogs using client-approved source data.",
+   "sections": [
+    {
+     "heading": "What we do",
+     "blocks": [
+      {
+       "ul": [
+        "Review duplicates, variants and broken records",
+        "Normalize title, category and attribute fields from approved sources",
+        "Build a missing-field and conflict register",
+        "Handle approved new-product uploads and field updates",
+        "Return a source-linked change log and QA report"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Good fit when",
+     "blocks": [
+      {
+       "ul": [
+        "Brands with duplicate or broken listings",
+        "Manufacturers and distributors publishing to multiple channels",
+        "Ecommerce teams with a product-data backlog"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What we need from you",
+     "blocks": [
+      {
+       "ul": [
+        "Catalog export",
+        "Approved source-of-truth product data",
+        "Channel requirements and templates",
+        "Client owner for product claims and merchandising choices"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What done means",
+     "blocks": [
+      {
+       "p": "The output is a reconciled catalog with a change log, unresolved-data list and clear maintenance state."
+      }
+     ]
+    },
+    {
+     "heading": "Boundary",
+     "blocks": [
+      {
+       "p": "We do not invent product specifications, regulatory claims, certifications, ingredients, dimensions or compatibility."
+      }
+     ]
+    },
+    {
+     "heading": "Common questions",
+     "blocks": [
+      {
+       "q": "Can you work from spreadsheets?",
+       "a": "Yes. A spreadsheet export and approved product source material are often enough to begin a cleanup."
+      },
+      {
+       "q": "Do you write marketing copy?",
+       "a": "The base service is catalog operations and structured product data, not creative copywriting."
+      },
+      {
+       "q": "Can you maintain the catalog after cleanup?",
+       "a": "Yes. Ongoing maintenance can be scoped separately after the cleanup."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "service_guides": {
+  "outsource-rfp-response": {
+   "source_path": "business-services/guides/outsource-rfp-response/index.html",
+   "eyebrow": "Sales and proposal leaders",
+   "h1": "When does it make sense to outsource an RFP response?",
+   "answer": "RFP response work is a strong outsourcing candidate when the company has the source material and subject-matter owners but lacks enough proposal capacity to build the compliance matrix, chase missing answers and assemble the submission.",
+   "meta_description": "How to outsource proposal assembly while keeping company facts, pricing decisions and final representations with the bidder.",
+   "sections": [
+    {
+     "heading": "Outsource the coordination, not the truth",
+     "blocks": [
+      {
+       "p": "The outside operator can read the solicitation, map every requirement, assemble approved facts, draft narrative and track attachments. It should not invent past performance, certifications, staff qualifications or commercial terms to make the response look complete."
+      }
+     ]
+    },
+    {
+     "heading": "Start with the compliance matrix",
+     "blocks": [
+      {
+       "p": "A polished answer that misses a mandatory form or answers the wrong requirement is still a bad proposal. The first artifact should show what the buyer asked for, where the answer will come from and which items remain unresolved."
+      }
+     ]
+    },
+    {
+     "heading": "Make missing information visible early",
+     "blocks": [
+      {
+       "p": "The biggest time loss in proposal work is often not writing. It is discovering late that the company never supplied the required resume, reference, insurance item or technical answer. A missing-item register makes that work ownable while there is still time."
+      }
+     ]
+    },
+    {
+     "heading": "Use a bounded first job",
+     "blocks": [
+      {
+       "p": "A single straightforward response is a useful first job when the company wants overflow capacity without committing to a full proposal team."
+      }
+     ]
+    }
+   ]
+  },
+  "lease-abstraction-cost-and-scope": {
+   "source_path": "business-services/guides/lease-abstraction-cost-and-scope/index.html",
+   "eyebrow": "Real estate operators",
+   "h1": "What belongs in a commercial lease abstract?",
+   "answer": "A useful lease abstract is a source-linked operating record: rent and escalations, options, notice windows, expense structure, obligations and the dates someone must act. It should make the source easier to use, not replace legal judgment.",
+   "meta_description": "A buyer guide to lease abstraction, amendments, critical dates and the line between operational extraction and legal interpretation.",
+   "sections": [
+    {
+     "heading": "Abstract the current document set",
+     "blocks": [
+      {
+       "p": "A base lease without its amendments is not the current agreement. The abstraction process should reconcile amendments, changed dates and superseded terms so operators are not acting from an old clause."
+      }
+     ]
+    },
+    {
+     "heading": "Critical dates need context",
+     "blocks": [
+      {
+       "p": "A renewal date by itself is not enough. The register should show the option, notice window, delivery method and source reference that makes the date meaningful."
+      }
+     ]
+    },
+    {
+     "heading": "Keep ambiguity visible",
+     "blocks": [
+      {
+       "p": "When amendments conflict or a clause genuinely requires legal interpretation, the abstract should flag the issue. Quietly choosing an interpretation turns an administrative service into unauthorized legal judgment."
+      }
+     ]
+    },
+    {
+     "heading": "Use the abstract for more than storage",
+     "blocks": [
+      {
+       "p": "A clean abstract can support CAM review, acquisition diligence, renewal tracking and portfolio reporting."
+      }
+     ]
+    }
+   ]
+  },
+  "sop-documentation-service": {
+   "source_path": "business-services/guides/sop-documentation-service/index.html",
+   "eyebrow": "Operations leaders",
+   "h1": "What should a useful SOP documentation service deliver?",
+   "answer": "A useful SOP lets someone who was not in the drafting conversation run the work, identify an exception and know who owns the decision. If it only describes the happy path, the organization still depends on tribal knowledge.",
+   "meta_description": "A buyer guide to SOP writing, process capture, exceptions, handoffs and the difference between documenting work and generating instructions.",
+   "sections": [
+    {
+     "heading": "Capture the work that actually happens",
+     "blocks": [
+      {
+       "p": "Existing policy documents and training notes are useful, but the process usually lives across screens, forms, conversations and workarounds. The documentation step has to reconcile those sources rather than choosing whichever one looks most official."
+      }
+     ]
+    },
+    {
+     "heading": "Write the decisions, not only the clicks",
+     "blocks": [
+      {
+       "p": "“Open the file and update the system” is not enough when the operator has to decide which record is current, what counts as complete or when to escalate. Those decision points and exceptions are part of the procedure."
+      }
+     ]
+    },
+    {
+     "heading": "Keep regulated judgment with qualified owners",
+     "blocks": [
+      {
+       "p": "Healthcare, legal, safety, financial and technical procedures often contain decisions that a documentation service should not invent. The right output names the authoritative source or qualified reviewer and preserves that boundary."
+      }
+     ]
+    },
+    {
+     "heading": "Use the SOP as an operating test",
+     "blocks": [
+      {
+       "p": "Hand the draft to someone who did not help write it. Can they complete the job and recognize the situations that need escalation?"
+      }
+     ]
+    }
+   ]
+  },
+  "crm-cleanup-before-migration": {
+   "source_path": "business-services/guides/crm-cleanup-before-migration/index.html",
+   "eyebrow": "Revenue operations",
+   "h1": "Clean the CRM before you migrate it",
+   "answer": "A migration does not fix bad CRM data. It moves the duplicate companies, stale contacts, broken ownership and inconsistent fields into a new system where they are often harder to unwind.",
+   "meta_description": "Why duplicate, stale and inconsistent CRM data should be resolved before migration, and how to clean it up without destructive bulk changes.",
+   "sections": [
+    {
+     "heading": "Profile before you clean",
+     "blocks": [
+      {
+       "p": "Start by measuring the record problems: duplicate rate, missing key fields, stale ownership, invalid lifecycle combinations and fields that are used inconsistently. A cleanup should be a set of explicit rules, not a mysterious script that “fixes the data.”"
+      }
+     ]
+    },
+    {
+     "heading": "Separate safe normalization from judgment",
+     "blocks": [
+      {
+       "p": "Whitespace, capitalization and standardized formatting are different from deciding whether two companies should be merged or whether an old opportunity should be closed. The second kind of change needs business rules and often a human review queue."
+      },
+      {
+       "p": "Good Remedy keeps destructive moves behind client approval and returns a change log so the cleanup can be reconciled."
+      }
+     ]
+    },
+    {
+     "heading": "Use a test batch for the migration too",
+     "blocks": [
+      {
+       "p": "Once the source is cleaner, map destination fields and run a small import. Confirm record counts, field values, relationships and exceptions before moving the full dataset. “The import completed” is not a reconciliation."
+      }
+     ]
+    },
+    {
+     "heading": "When a one-time cleanup is enough",
+     "blocks": [
+      {
+       "p": "If the underlying entry rules are sound, a bounded cleanup may be all the business needs. If bad records immediately reappear, the next problem is governance or workflow, not another cleanup project."
+      }
+     ]
+    }
+   ]
+  },
+  "ecommerce-catalog-cleanup": {
+   "source_path": "business-services/guides/ecommerce-catalog-cleanup/index.html",
+   "eyebrow": "Ecommerce operations",
+   "h1": "How do you clean an ecommerce product catalog without inventing product data?",
+   "answer": "Catalog cleanup should make product data more consistent, not more imaginative. Every title, variant, dimension, ingredient, certification and compatibility claim needs a source the brand actually owns or accepts.",
+   "meta_description": "A practical guide to catalog deduplication, attributes, variants and source-of-truth controls for ecommerce cleanup.",
+   "sections": [
+    {
+     "heading": "Start with source-of-truth fields",
+     "blocks": [
+      {
+       "p": "Decide which file, PIM, ERP or approved product sheet governs each field. When two sources disagree, the cleanup should create a conflict for review instead of picking the value that seems most plausible."
+      }
+     ]
+    },
+    {
+     "heading": "Fix structure before copy",
+     "blocks": [
+      {
+       "p": "Duplicate SKUs, broken parent-child relationships, inconsistent categories and missing required attributes can prevent a listing from functioning at all. Those structural issues usually deserve attention before rewriting marketing language."
+      }
+     ]
+    },
+    {
+     "heading": "Use a change log",
+     "blocks": [
+      {
+       "p": "A change log lets the brand see what was normalized, what was merged, what is still missing and which records need a product owner. That makes catalog work repeatable across channels."
+      }
+     ]
+    },
+    {
+     "heading": "When ongoing maintenance makes sense",
+     "blocks": [
+      {
+       "p": "If new products and marketplace changes keep creating drift, the catalog needs an operating desk after the cleanup."
+      }
+     ]
+    }
+   ]
+  },
+  "outsourced-accounts-receivable-follow-up": {
+   "source_path": "business-services/guides/outsourced-accounts-receivable-follow-up/index.html",
+   "eyebrow": "Finance leaders",
+   "h1": "What should you outsource in accounts receivable follow-up?",
+   "answer": "Routine AR follow-up is a good outsourcing candidate because most of the work is a repeatable queue: confirm the invoice, contact the customer, record the response, track the promised date and route disputes to the person who can actually decide them.",
+   "meta_description": "How to separate routine invoice follow-up from disputes, collections and commercial decisions when outsourcing AR administration.",
+   "sections": [
+    {
+     "heading": "Keep the ordinary queue ordinary",
+     "blocks": [
+      {
+       "p": "Most open invoices do not require a lawyer, a collector or a CFO. They require the right billing contact, the invoice and supporting document, a reminder, a response state and a next action. The service should make those states visible."
+      },
+      {
+       "p": "That frees the finance team to spend time on real exceptions: contractual disputes, concessions, short-pays, damaged relationships or accounts that have crossed into formal collections."
+      }
+     ]
+    },
+    {
+     "heading": "Draw the collections boundary clearly",
+     "blocks": [
+      {
+       "p": "An administrative AR desk should not threaten legal action, report credit or act like a third-party collection agency. Good Remedy’s scope is ordinary B2B invoice follow-up. Disputed or escalated debt goes back to the client or its authorized collection/legal provider."
+      }
+     ]
+    },
+    {
+     "heading": "What to measure",
+     "blocks": [
+      {
+       "ul": [
+        "Open invoices touched on schedule",
+        "Promise-to-pay dates and whether they are met",
+        "Invoices blocked by missing documents",
+        "Disputes routed to an accountable owner",
+        "Aging movement by bucket and customer"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "A simple starting scope",
+     "blocks": [
+      {
+       "p": "The useful pilot is a defined aging population with approved message tone and escalation rules, not the entire finance function on day one."
+      }
+     ]
+    }
+   ]
+  },
+  "outsourced-order-management": {
+   "source_path": "business-services/guides/outsourced-order-management/index.html",
+   "eyebrow": "Operations leaders",
+   "h1": "What order-management work can a company safely outsource?",
+   "answer": "Order management is outsourceable when the routine path is clear. The outside desk can capture the order, validate required fields, enter it, request missing information and surface exceptions. It should not invent commercial terms to make the order fit.",
+   "meta_description": "How to outsource routine order entry and follow-up while pricing, availability, substitutions and exceptions stay under client control.",
+   "sections": [
+    {
+     "heading": "Define the straightforward path first",
+     "blocks": [
+      {
+       "p": "List the required order fields, source of approved pricing/terms, customer identifiers and the system state that counts as successfully entered. That turns order entry into a repeatable service instead of a vague “help with operations” request."
+      }
+     ]
+    },
+    {
+     "heading": "Make exceptions a product of the system",
+     "blocks": [
+      {
+       "p": "A price mismatch, missing PO, unavailable item or tax question should become a named exception with an accountable owner. The goal is not to make the outsourcing provider decide everything. It is to stop ordinary work from hiding the decisions that still belong to the business."
+      }
+     ]
+    },
+    {
+     "heading": "Protect payment and customer data",
+     "blocks": [
+      {
+       "p": "If payment-card data is involved, keep the outside operator inside a compliant client-owned system or outside the card-data path entirely. The same principle applies to customer data that has contractual or regulatory handling requirements."
+      }
+     ]
+    },
+    {
+     "heading": "Start with one queue",
+     "blocks": [
+      {
+       "p": "One inbox, one customer segment or one order type is enough to establish the process before expanding."
+      }
+     ]
+    }
+   ]
+  },
+  "supplier-onboarding-outsourcing": {
+   "source_path": "business-services/guides/supplier-onboarding-outsourcing/index.html",
+   "eyebrow": "Procurement and AP",
+   "h1": "What should an outsourced supplier onboarding desk handle?",
+   "answer": "Supplier onboarding is a good outsourced queue when the client has clear requirements. The outside desk can collect the packet, chase missing items and prepare the record; approval and sensitive bank-control decisions should remain with the company.",
+   "meta_description": "How procurement and AP can outsource supplier-document chasing while keeping approvals, banking controls and risk decisions in-house.",
+   "sections": [
+    {
+     "heading": "Turn requirements into one visible checklist",
+     "blocks": [
+      {
+       "p": "The supplier should not get five different requests from AP, procurement and risk. Build one approved matrix for the supplier type and use it to drive collection and completeness review."
+      }
+     ]
+    },
+    {
+     "heading": "Keep bank changes under client control",
+     "blocks": [
+      {
+       "p": "Banking information is both sensitive and consequential. An outsourced onboarding desk can collect through a secure client-approved path, but final bank creation or change should stay inside the company’s control framework."
+      }
+     ]
+    },
+    {
+     "heading": "Make the queue measurable",
+     "blocks": [
+      {
+       "ul": [
+        "Supplier invited",
+        "Documents received",
+        "Missing item named",
+        "Approval-ready packet",
+        "Exception owner assigned",
+        "Aging since last movement"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Start with the paperwork, then learn the real exceptions",
+     "blocks": [
+      {
+       "p": "Once the queue is running, the client can see which exceptions actually deserve procurement time."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ai_guides": {
+  "ai-customer-onboarding": {
+   "source_path": "guides/ai-customer-onboarding/index.html",
+   "eyebrow": "Client service and operations teams",
+   "h1": "How do you move an AI onboarding pilot into actual operations?",
+   "answer": "An AI-assisted onboarding operation should carry a customer from an agreed sale to a ready service handoff. That includes collecting information, checking completeness, identifying exceptions, obtaining the required human decisions and passing current commitments to the delivery team. Good Remedy can help scope and build that connected operation around the client's existing systems.",
+   "meta_description": "Move an AI customer-onboarding pilot into daily use with readiness criteria, exception handling, named owners and an accepted handoff.",
+   "sections": [
+    {
+     "heading": "Define what complete means to the receiving team",
+     "blocks": [
+      {
+       "p": "A customer can be complete in sales and still be unready for service. The commercial terms may be agreed while required documents are missing or an unusual promise has not reached delivery. If an AI labels the account ready from the sales record alone, the next team inherits the unfinished work."
+      },
+      {
+       "p": "Start with the receiving team’s actual job. What do they need to act, which conditions can remain open, and who may accept an exception? Then work back to the intake. That forms the operation before deciding where extraction, drafting or routing will save effort."
+      }
+     ]
+    },
+    {
+     "heading": "Define what ready means",
+     "blocks": [
+      {
+       "p": "An uploaded document is not necessarily an accepted document. A completed form does not necessarily mean the customer can enter service. Define the business conditions for readiness before choosing what the AI should automate."
+      },
+      {
+       "p": "For a service business, readiness could include an agreed scope, named contacts, required documents, an assigned delivery owner and resolved exceptions. The actual conditions depend on the business and remain its responsibility."
+      }
+     ]
+    },
+    {
+     "heading": "Follow the onboarding chain",
+     "blocks": [
+      {
+       "ul": [
+        "Receive the customer record and commitments made during sales.",
+        "Request only the information needed for the agreed service.",
+        "Check completeness and identify conflicting or missing information.",
+        "Present uncertain cases and consequential decisions to the appropriate person.",
+        "Record the decision and hand the accepted information to delivery.",
+        "Keep later changes connected to the customer record and affected work."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What people should see",
+     "blocks": [
+      {
+       "p": "The onboarding coordinator needs a queue showing what is missing and who owns the next step. A reviewer needs the relevant documents and the reason a decision is requested. The delivery owner needs the accepted scope and unresolved conditions. A manager needs to see where customers are waiting and why."
+      },
+      {
+       "p": "The AI can assist with extraction, comparison, preparation and routing within its access and agreed responsibilities. Permissions in software and the person's authority to accept a customer are separate questions."
+      }
+     ]
+    },
+    {
+     "heading": "Move from demonstration to a supported release",
+     "blocks": [
+      {
+       "p": "A demonstration may use one clean application and a person who already knows the answer. Daily operation introduces incomplete records, duplicate requests, absent reviewers and changes after approval. List those differences before expanding the pilot."
+      },
+      {
+       "p": "Run a limited release for one customer type with an owner who can inspect exceptions and pause the automation. Agree how to recover a failed handoff, where to record decisions, and who supports the operation when access or a model changes. Expand after the receiving team can use the result and the observed exceptions have a workable response."
+      }
+     ]
+    },
+    {
+     "heading": "What to test before use",
+     "blocks": [
+      {
+       "p": "Test a complete application, an incomplete one and a case with contradictory information. Change an accepted field and check whether the right downstream work is reconsidered. Confirm that the receiving person can see what was actually approved."
+      },
+      {
+       "p": "These are illustrative acceptance checks. A real implementation needs tests for its own systems, data and business requirements. Good Remedy's scope should identify the delivered workflow, integrations, human responsibilities and acceptance evidence."
+      }
+     ]
+    },
+    {
+     "heading": "Improve the work while introducing AI",
+     "blocks": [
+      {
+       "p": "An onboarding engagement does not have to begin with a broken AI tool. It can begin with an ordinary process that people want to improve. Forming the workflow may reveal duplicate requests, unclear responsibilities or a handoff that depends on one employee’s memory. Fixing those conditions is part of designing a useful AI-enabled operation."
+      },
+      {
+       "p": "Judge the result by whether the customer reaches service with the right commitments, information and responsible people in place. A faster document summary is one contribution to that outcome. It is not the entire outcome."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Can AI approve onboarding automatically?",
+       "a": "Only the agreed operation can determine which actions may be delegated. Consequential decisions need the business's proper authority and any applicable professional requirements."
+      },
+      {
+       "q": "Is this a replacement for our CRM?",
+       "a": "Not necessarily. The CRM may remain the customer record while other tools handle documents, work queues or delivery. The implementation must establish how they stay consistent."
+      },
+      {
+       "q": "What is a practical starting point?",
+       "a": "One customer type and one service with clear intake, readiness and delivery criteria."
+      }
+     ]
+    }
+   ]
+  },
+  "ai-implementation-partners": {
+   "source_path": "guides/ai-implementation-partners/index.html",
+   "eyebrow": "Implementation partners",
+   "h1": "Your client wants AI. How do you scope the implementation?",
+   "answer": "A client can know what hurts before they know what needs to be built. They ask for an agent, a chatbot or an integration because those are the pieces they can name. Good Remedy works with the client and implementation firm to form the operation behind that request: the job, the people, the existing systems, the decisions and what has to happen when circumstances change. Then we agree on a complete first part to build.",
+   "meta_description": "A guide for implementation firms turning a client AI request into workable scope, clear deliverables, responsibilities and room to expand.",
+   "sections": [
+    {
+     "heading": "The request is a starting point",
+     "blocks": [
+      {
+       "p": "Consider a client asking for an AI assistant to answer customer questions. The assistant needs information. But the service team also needs to know when an answer creates a commitment, who can change that commitment, and what delivery must receive. Connecting the assistant to documents will not settle those questions. The client may be describing a service operation through its most visible component."
+      },
+      {
+       "p": "Showing that wider operation gives the client a choice. Keep the first build narrow if that is what the business needs. Make its connections visible so the second build does not require undoing the first. A larger view should help control scope, not become an excuse to sell everything."
+      }
+     ]
+    },
+    {
+     "heading": "When the client asks for one piece",
+     "blocks": [
+      {
+       "p": "A client asks for an agent to review incoming requests. Building the review is only part of the job. Someone must establish which requests belong in the queue, what information the agent may use, what counts as a complete request, and where an uncertain result goes. The work also needs an owner after the implementation team hands it over."
+      },
+      {
+       "p": "These questions can change the scope of the build. Resolving them early gives the client and implementation firm something concrete to agree on, including what the first release will leave for later."
+      }
+     ]
+    },
+    {
+     "heading": "Follow the work through the people",
+     "blocks": [
+      {
+       "p": "Leadership may describe a growth goal. A department head translates it into a plan. An associate works through the actual queue, exceptions and customer conversations. The implementation has to connect those levels. A strategy that never reaches the work and an automation that cannot account for the strategy are both incomplete."
+      },
+      {
+       "p": "For the builder, that means agreeing on more than a successful API call. What does the next person receive? Can they tell what was decided? What happens if the request changes after that decision? Those answers belong in the build and its acceptance checks."
+      }
+     ]
+    },
+    {
+     "heading": "What the shared work produces",
+     "blocks": [
+      {
+       "ul": [
+        "A map of the operation from incoming request to completed outcome.",
+        "An inventory of existing applications, records and AI tools, with a decision about what to keep or connect.",
+        "A buildable agreement covering inputs, outputs, responsibilities, exceptions and acceptance criteria.",
+        "An implementation plan with a coherent first release and an explicit path to the wider operation.",
+        "A handoff showing how the operation will be supported and changed after launch."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "How the responsibilities can fit",
+     "blocks": [
+      {
+       "p": "Good Remedy can help form the work, define the operating architecture and participate in the agreed build. The implementation firm can contribute its client relationship, delivery team and platform specialization. The client retains the decisions that belong to its business. The actual division of implementation, support and commercial responsibilities is agreed for the engagement."
+      },
+      {
+       "p": "For example, a CRM implementation firm might build the integration while GR works with the client on what an approved account means, which exceptions need a person and what the delivery team must inherit from sales. This is an illustrative arrangement, not a report of a completed customer engagement."
+      }
+     ]
+    },
+    {
+     "heading": "A useful first conversation",
+     "blocks": [
+      {
+       "p": "Bring the client request, a description of the current process and the systems already involved. Identify where the team is confident and where it is still guessing. A useful outcome is an agreed next piece of work, its owner and the evidence needed to judge it."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Do we have to replace our implementation team?",
+       "a": "No. The engagement can be designed around the firm's existing team and technical strengths. Responsibilities and access should be agreed before work begins."
+      },
+      {
+       "q": "Is this just a requirements document?",
+       "a": "The work should result in an operation that can be built, tested and used. Documentation supports that outcome; implementation responsibilities and deliverables belong in the agreed scope."
+      },
+      {
+       "q": "Can we start with one client function?",
+       "a": "Yes. Start with a function that has a clear beginning, outcome and owner. Define how it connects to the rest of the client's work."
+      }
+     ]
+    }
+   ]
+  },
+  "ai-sales-research-and-handoffs": {
+   "source_path": "guides/ai-sales-research-and-handoffs/index.html",
+   "eyebrow": "Sales and revenue operations",
+   "h1": "How do you turn AI sales research into a useful CRM handoff?",
+   "answer": "The research is finished, but the salesperson still has to check the company, reconstruct the reason for contact and work out what to do next. That is the handoff to improve. Carry the evidence, uncertainty, contact history and a reasoned next step into the account record. Good Remedy can help design and implement that chain as part of a connected sales operation.",
+   "meta_description": "Help salespeople act on AI research without repeating it by connecting account evidence, qualification, contact history and follow-up.",
+   "sections": [
+    {
+     "heading": "Transfer the judgment the next person needs",
+     "blocks": [
+      {
+       "p": "A researcher may understand an account after an hour of reading. Their colleague receives three links and a polished paragraph. What disappeared is why those sources mattered, which possibility was rejected and what would change the proposed approach."
+      },
+      {
+       "p": "A useful handoff carries enough of that basis for the next person to work independently. It identifies the actual business, the evidence, the remaining hypothesis and the next useful question. It should reduce the need to call the researcher back, while leaving room for the salesperson to disagree with the proposed approach."
+      }
+     ]
+    },
+    {
+     "heading": "Give each signal a disposition",
+     "blocks": [
+      {
+       "p": "A company announcement, executive change or implementation initiative can justify investigation. It does not establish buying intent on its own. The operation should preserve the signal and its date, identify the company, check duplicates and decide whether to research, monitor, dismiss or route it."
+      },
+      {
+       "p": "Several signals may belong to the same account. Keeping them together helps a salesperson understand what has changed without treating every mention as a new prospect."
+      }
+     ]
+    },
+    {
+     "heading": "Do the associate-level research",
+     "blocks": [
+      {
+       "ul": [
+        "Visit the company website and establish what it actually does.",
+        "Read the original signal and separate the announcement from assumptions about its meaning.",
+        "Identify relevant executives and the person likely to own the work.",
+        "Check the company's public contact routes and existing relationship history.",
+        "Consult licensed contact tools where available, recording source and verification status.",
+        "Look for current news and corroborating information.",
+        "Prepare direct business contact details where verified, or preserve the best available front door without guessing."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Deliver a brief someone can act on",
+     "blocks": [
+      {
+       "p": "The account brief should explain why the company might fit, what remains uncertain, who to approach, what evidence supports the approach and what to ask next. A suggested message should relate to the company's actual situation. The next action needs an owner and a due date."
+      },
+      {
+       "p": "Contact availability, relationship history and requests not to be contacted belong in the operation. Draft preparation and authorization to send are distinct. Existing CRM and outreach controls should remain connected to the work."
+      }
+     ]
+    },
+    {
+     "heading": "Test the handoff with someone new",
+     "blocks": [
+      {
+       "p": "Give the brief to a colleague who did not conduct the research. Ask them to identify the current account, the original signal, the proposed contact route and the next action without asking the researcher to reconstruct the work. If they cannot, the handoff needs more than a polished summary."
+      },
+      {
+       "p": "Preserve source links, dates, the owner and the difference between an observed fact and a proposed approach. When the account changes hands, transfer access to the permitted records and confirm who takes responsibility for open follow-ups. Do not treat a copied chat as evidence that the new owner received the current state."
+      }
+     ]
+    },
+    {
+     "heading": "What happens after a reply",
+     "blocks": [
+      {
+       "p": "A reply can correct the research, identify another owner, reveal a real project or end the outreach. Preserve that new information in the account record and update the next step. The system should support the salesperson through the conversation rather than continuing a sequence that no longer fits."
+      },
+      {
+       "p": "This describes a possible implementation scope, not a claim of automated prospecting results. Source access, contact-tool licenses, integrations and sending arrangements must be confirmed for each engagement."
+      }
+     ]
+    },
+    {
+     "heading": "Keep one account current as the conversation develops",
+     "blocks": [
+      {
+       "p": "Research, a drafted message, a real reply, a meeting and an agreed project are different events. The operation needs to remember which actually occurred. A buyer’s correction should change the account picture and the next action, rather than sit in a separate chat while an old plan keeps running."
+      },
+      {
+       "p": "If a commercial conversation becomes implementation work, carry the agreed scope and open questions into delivery. Do not make the client explain the same job again because the sales tools and delivery tools belong to different teams."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Does every signal become outreach?",
+       "a": "No. Research can support dismissal, monitoring, a request for more evidence or a different contact route. Useful qualification includes deciding when not to proceed."
+      },
+      {
+       "q": "Can this use Apollo or ZoomInfo?",
+       "a": "The operation can be scoped around tools the client is licensed and authorized to use. Actual API access and integration behavior must be checked before promising a connection."
+      },
+      {
+       "q": "What would the salesperson receive?",
+       "a": "A sourced account brief, relevant contact route, reason for the proposed approach, unresolved questions and a named next action."
+      }
+     ]
+    }
+   ]
+  },
+  "choose-ai-implementation-help": {
+   "source_path": "guides/choose-ai-implementation-help/index.html",
+   "eyebrow": "Business owners and department leaders",
+   "h1": "What should AI implementation include besides the model or agent?",
+   "answer": "Choose implementation help by the operation you need delivered. Ask who will define the work, connect the systems, build the software, test exceptions and support the result. Compare providers against the same scope and acceptance criteria. Good Remedy's approach begins with the complete work and an agreed first implementation, including the people and systems that must carry it forward.",
+   "meta_description": "Questions to ask an AI implementation provider about scope, systems, deliverables, cost, human responsibility and evidence the operation works.",
+   "sections": [
+    {
+     "heading": "Buy the operation your people will use",
+     "blocks": [
+      {
+       "p": "A model demonstration shows that AI can perform a task. An implementation needs to show how that contribution becomes useful work inside the business. Who brings the request? What does the worker receive? Who decides the unresolved matters? Which system records the result? Who takes it from there?"
+      },
+      {
+       "p": "Walk through the working day of the people involved. The associate needs a usable queue and a way to resolve exceptions. The manager needs current work and decisions that require attention. Leadership needs to understand whether the operation is accomplishing its purpose. The same implementation has to support those related needs."
+      }
+     ]
+    },
+    {
+     "heading": "Different providers can play different parts",
+     "blocks": [
+      {
+       "p": "A platform specialist may be a strong fit for a defined configuration or integration. An automation firm may build repeatable flows. A broader operating problem may also require someone to establish shared records, human responsibilities and behavior when the work changes."
+      },
+      {
+       "p": "These roles can be combined. The useful question is whether the engagement covers the operation's needs and whether each responsibility has an owner. This guide is published by Good Remedy, a provider of implementation help. It is our approach to evaluating scope, not an independent vendor ranking."
+      }
+     ]
+    },
+    {
+     "heading": "Ask to see the deliverable",
+     "blocks": [
+      {
+       "ul": [
+        "Which people will use the delivered software, and what will their working day look like?",
+        "Which applications and records will actually be connected?",
+        "What can the AI do, and what still requires a person?",
+        "What happens when information is missing or contradictory?",
+        "What evidence must be produced before the client accepts the work?",
+        "Who handles support, model changes, access changes and new exceptions?"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Compare the full cost",
+     "blocks": [
+      {
+       "p": "Separate initial formation and implementation from software licenses, model usage, hosting, support and future changes. Identify work the client's own people must perform. A small subscription may still depend on substantial internal coordination; a larger initial build may include more of that work. Compare actual commitments rather than labels."
+      },
+      {
+       "p": "For an affordable first engagement, choose a useful operation with bounded integration requirements and reuse existing systems where appropriate. Good Remedy scopes Build and Fix work after discovery. No equivalent-scope cost comparison or universal savings claim is established by this guide."
+      }
+     ]
+    },
+    {
+     "heading": "Start with an operation you can recognize",
+     "blocks": [
+      {
+       "p": "Examples include moving a customer from intake to service, turning a sales signal into a researched account and follow-up, or keeping delivery work current when scope changes. Each crosses several steps while still having a recognizable outcome."
+      },
+      {
+       "p": "Ask a prospective provider to walk through a normal case, a difficult exception and a change after launch. That conversation should make the proposed work more concrete. Good Remedy's first conversation starts with the job you want to improve and the tools and people already involved."
+      }
+     ]
+    },
+    {
+     "heading": "Affordability depends on delivery, too",
+     "blocks": [
+      {
+       "p": "A smaller company can have a complicated operation without an enterprise transformation budget. A practical engagement should reuse what the company already owns, select a complete first function and make later expansion explicit. Reusable delivery machinery can reduce rebuilding across engagements, but the actual hours, support needs and costs still have to be measured."
+      },
+      {
+       "p": "Ask what you will need to keep doing manually after launch. If the apparent saving depends on a founder continuously repairing the workflow, that work belongs in the cost comparison. Good Remedy’s aim is useful operating capability at a cost proportionate to the job; an equivalent-scope savings claim needs actual delivery evidence."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Do we need a company-wide platform project?",
+       "a": "Not necessarily. A complete first operation can be limited in scope while the design accounts for later connections."
+      },
+      {
+       "q": "How much does Good Remedy implementation cost?",
+       "a": "Build and Fix engagements are scoped after discovery. The homepage describes the separately bounded Diligence Readout offer; it is not a general implementation price."
+      },
+      {
+       "q": "What should we ask before signing?",
+       "a": "Ask for specific deliverables, responsibilities, assumptions, acceptance evidence, support arrangements and how changes will be priced and handled."
+      }
+     ]
+    }
+   ]
+  },
+  "connect-ai-tools-across-the-business": {
+   "source_path": "guides/connect-ai-tools-across-the-business/index.html",
+   "eyebrow": "Founders and operations leaders",
+   "h1": "Who can help connect the AI tools we already bought?",
+   "answer": "Start by deciding what the business needs to accomplish across its people and systems. Then decide what should connect. The tools and AI workspaces you already own are part of the starting material. Good Remedy helps form a shared operating structure around them, with a clear first implementation and a path for the connected operation to develop. Each integration still needs an access and feasibility check.",
+   "meta_description": "A practical approach to connecting AI tools, CRM records, people and decisions across a business operation without starting from scratch.",
+   "sections": [
+    {
+     "heading": "Your people may already be the integration",
+     "blocks": [
+      {
+       "p": "Someone reads a CRM record, checks a spreadsheet, asks a colleague what was agreed, pastes the answer into an AI chat and carries the result to the next team. The applications may all be functioning. The connection between them is being supplied by a person who remembers the job."
+      },
+      {
+       "p": "Before automating that work, make the decisions inside it visible. Which record wins when two disagree? Is the colleague explaining a fact or granting an exception? Does the next team need a summary, an approved instruction or a completed action? Passing the same text between applications does not preserve those differences by itself."
+      }
+     ]
+    },
+    {
+     "heading": "Follow one job all the way through",
+     "blocks": [
+      {
+       "p": "Consider a new customer moving from sales to onboarding to service delivery. Sales may have an AI research tool, onboarding may use a document assistant and delivery may have a project system. The business still needs the agreed scope, promises, approvals and unresolved questions to travel with the customer."
+      },
+      {
+       "p": "A useful operating design makes those shared facts explicit. It establishes where the current record lives, which system may update it and what happens when two records disagree. This example illustrates the design problem; it is not a customer result."
+      }
+     ]
+    },
+    {
+     "heading": "What to inventory",
+     "blocks": [
+      {
+       "ul": [
+        "The actual steps people perform, including spreadsheets and manual work between applications.",
+        "Existing agents, prompts, integrations, AI workspaces and software subscriptions.",
+        "Records of customer commitments, current status and completed decisions.",
+        "People responsible for exceptions, approvals and ongoing support.",
+        "Access restrictions and the information that should stay in each existing system."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What an initial implementation can contain",
+     "blocks": [
+      {
+       "p": "A first release might connect intake, research, a human review queue and an approved handoff. Depending on the environment, delivery can include data definitions, integration code, workflow configuration and a shared view of work in progress. The scope must name the systems that will actually be connected and the behavior that will be tested."
+      },
+      {
+       "p": "The aim is to let a person see what is current, what needs attention and what happened without reconstructing the job from several chats. GR does not offer a proven universal connector catalog. Broader coverage depends on establishing and testing each required connection in the client's environment."
+      }
+     ]
+    },
+    {
+     "heading": "Keep the first release affordable",
+     "blocks": [
+      {
+       "p": "Choose a complete, useful operation with a limited number of systems and a named owner. Reuse software the company already has where it fits. Separate necessary integration work from optional replacement projects. Include maintenance and exception handling in the estimate, rather than judging cost from a demonstration alone."
+      },
+      {
+       "p": "Good Remedy scopes implementation after discovery. We do not publish a universal implementation price or claim a demonstrated cost advantage for every environment."
+      }
+     ]
+    },
+    {
+     "heading": "Keep the whole operation in view",
+     "blocks": [
+      {
+       "p": "A company may want its sales, onboarding, delivery and management work to become connected over time. That is a legitimate buying horizon. Start with one complete function whose result can be used by the next person, while keeping the larger relationships in the design."
+      },
+      {
+       "p": "The point is not to predict every future workflow. It is to establish where shared meaning and decisions live, how a change affects dependent work, and what each participating tool or person needs to know. The operation should become easier to extend as the business learns."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Can we keep our current AI tools?",
+       "a": "Often that is the sensible starting point. Each tool needs to be assessed for the particular job, its access, data handling and ability to exchange the required information."
+      },
+      {
+       "q": "Do all departments need to change at once?",
+       "a": "No. A coherent first operation can cross only the teams and systems needed for its outcome. The wider map helps prevent that first build from becoming another disconnected tool."
+      },
+      {
+       "q": "What should we bring to a scoping discussion?",
+       "a": "A real recurring job, its owner, the tools involved and an example of a handoff or exception that currently requires manual repair."
+      }
+     ]
+    }
+   ]
+  },
+  "fix-ai-workflow-handoffs": {
+   "source_path": "guides/fix-ai-workflow-handoffs/index.html",
+   "eyebrow": "Teams with existing AI workflows",
+   "h1": "Why do AI workflows break when requirements change?",
+   "answer": "A workflow can fail even when the information still exists. The next person or AI worker may recover an older file, miss a settled decision or treat a correction as a fresh proposal. Good Remedy examines what the work depends on and how its accepted state travels between steps. The repair should preserve what is still valid, identify what changed and let the next worker continue from the right place.",
+   "meta_description": "How to investigate repeated context loss, forgotten corrections and broken handoffs in an existing AI workflow, then scope the repair.",
+   "sections": [
+    {
+     "heading": "The file is there. The work still gets lost.",
+     "blocks": [
+      {
+       "p": "You finish a discussion, settle a decision and ask for a small amendment. Another chat reviews the result without the same context and reopens the decision. Each response can sound reasonable on its own. Together, they make you carry the agreement between workers and explain why the job is already further along."
+      },
+      {
+       "p": "This is a general illustration of a problem recorded during GR’s development, not a client case study or proof that one technical remedy solves every instance. It points to a concrete question: does the next worker receive the current work, or merely another document about it?"
+      }
+     ]
+    },
+    {
+     "heading": "Start with one real failure",
+     "blocks": [
+      {
+       "p": "Collect the input, the expected outcome, the returned work and the correction someone had to make. Check whether the worker received an outdated file, a missing decision or instructions for a different stage. A confident answer can still be based on the wrong state of the job."
+      },
+      {
+       "p": "If people keep pasting the same corrections into new chats, the operation may need a durable way to preserve and supply the accepted state. More context is useful only when the next worker can tell what is current and what authority it carries."
+      }
+     ]
+    },
+    {
+     "heading": "A correction should change what happens next",
+     "blocks": [
+      {
+       "p": "A correction may fix a fact, change the goal, exercise human authority or challenge the way the whole job has been understood. Those inputs need different treatment. Appending every instruction to a longer prompt does not resolve which earlier assumptions are now wrong."
+      },
+      {
+       "p": "Record the accepted correction at the level where it belongs. Identify which outputs depended on the old assumption and which can remain. Supply the changed state to the next worker. Then test a new handoff to see whether the correction actually affects the work."
+      }
+     ]
+    },
+    {
+     "heading": "Inspect the whole handoff",
+     "blocks": [
+      {
+       "ul": [
+        "Where does the accepted decision live?",
+        "What tells the next person or AI worker that this is the current version?",
+        "Which source or instruction changed?",
+        "Which outputs depend on that change?",
+        "Who may resolve a disagreement?",
+        "How is completed work checked and returned to the system people actually use?"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Make the repair observable",
+     "blocks": [
+      {
+       "p": "An agreed repair might change how context is assembled, how a result is validated, how a human decision is recorded or how the receiving application is updated. The implementation should name the part being changed and preserve a way to compare behavior before and after."
+      },
+      {
+       "p": "Repeat the original failure case. Then change a source or owner and check the next handoff. Confirm that the operation makes its uncertainty visible and that useful work can continue where the change has no effect."
+      }
+     ]
+    },
+    {
+     "heading": "How Good Remedy can help",
+     "blocks": [
+      {
+       "p": "Bring the workflow, a recent example and the systems involved. We can help establish what is failing and the scope of a useful repair. A broader redesign may be justified when several disconnected tools share the same unresolved operating problem. The first movement should still have a clear outcome and acceptance criteria."
+      },
+      {
+       "p": "Implementation is scoped after discovery. This guide does not promise that every context failure has the same cause or that instructions alone can make a model reliable."
+      }
+     ]
+    },
+    {
+     "heading": "Do not make the founder hold the system together",
+     "blocks": [
+      {
+       "p": "If progress requires someone to remember every decision, choose the right old conversation and keep telling the AI where to resume, that person has become part of the operating infrastructure. Their effort can hide how little continuity the system supplies."
+      },
+      {
+       "p": "A useful repair should reduce that reconstruction burden. Ask another person to pick up the work, introduce a relevant change, and observe where they still need the original operator. That gives the team a more meaningful test than asking the same well-informed chat whether it remembers."
+      }
+     ]
+    },
+    {
+     "heading": "Common implementation questions",
+     "blocks": [
+      {
+       "q": "Should we switch models?",
+       "a": "A different model may help some failures. First check whether the current worker had the correct sources, decisions and task. A model change does not resolve a missing business record."
+      },
+      {
+       "q": "Can we preserve our existing automation?",
+       "a": "Yes, where it remains useful. Inspection should distinguish what to retain, adapt, reconnect or replace."
+      },
+      {
+       "q": "What counts as a successful repair?",
+       "a": "The agreed failure is addressed, the required handoff works, and the team has evidence and ownership for continued use."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

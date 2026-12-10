@@ -1,0 +1,297 @@
+"""Build the acquisition pages beneath the corporate site from tools/acquisition_content.json.
+
+Static output, same design as the service pages (assets/operations.css, site.js). Run from the
+repository root:  python3 tools/build_acquisition.py
+Writes: /business-services/ (hub, 9 services, retired-slug redirects), /business-services/guides/
+(hub, 8 buyer guides, retired-guide redirects), /guides/ (hub, 6 AI implementation guides).
+"""
+import html
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+C = json.loads((ROOT / "tools" / "acquisition_content.json").read_text())
+REVIEWED = "December 2026"
+SITE = "https://grmove.com"
+e = html.escape
+
+# Credible bounded services: slug -> (short name, group, card line). Order is the hub order.
+SERVICES = {
+    "b2b-appointment-setting": ("B2B appointment setting", "Win and grow",
+        "Outbound email run end to end: list, messages, replies, and qualified meetings on your calendar."),
+    "rfp-bid-response": ("RFP and bid response", "Win and grow",
+        "Every requirement mapped and answered from facts you approve, with what is missing made explicit."),
+    "contract-abstraction": ("Contract abstraction", "Documents and records",
+        "Key terms out of the PDFs and into a structured register, each tied to its source."),
+    "lease-abstraction-critical-dates": ("Lease abstraction and critical dates", "Documents and records",
+        "A reconciled abstract and a critical-date register that operators can act from."),
+    "sop-process-documentation": ("SOP and process documentation", "Documents and records",
+        "Procedures someone else can run, with the decisions and exceptions written down."),
+    "crm-cleanup": ("CRM cleanup", "Data cleanup",
+        "Duplicates, stale records and ownership conflicts resolved under rules you approve."),
+    "vendor-master-cleanup": ("Vendor master cleanup", "Data cleanup",
+        "A reconciled vendor file with every merge and deactivation visible before it is applied."),
+    "data-migration-cleanup": ("Data migration and reconciliation", "Data cleanup",
+        "Mapped, tested and reconciled records, so the migration is checked, not assumed."),
+    "ecommerce-catalog-management": ("Ecommerce catalog cleanup", "Data cleanup",
+        "A consistent catalog built from your approved product data, with a change log."),
+}
+SERVICE_NOTES = {
+    "b2b-appointment-setting": "Good Remedy runs this outbound process for its own business development.",
+}
+# Recurring queue work carried only as a managed operation (pilot), not sold as a standalone service.
+OPERATIONS = [
+    ("Accounts receivable follow-up", "ar-follow-up-desk", "outsourced-accounts-receivable-follow-up"),
+    ("Renewal follow-up", "saas-renewal-desk", None),
+    ("Supplier onboarding", "supplier-onboarding", "supplier-onboarding-outsourcing"),
+    ("Order entry and order management", "order-management-desk", "outsourced-order-management"),
+    ("Subcontractor certificate tracking", "subcontractor-coi-compliance", None),
+    ("Invoice intake and exception routing", "ap-processing", None),
+]
+# Retired, not offered: regulated, contingency, or outside Good Remedy's direction. Redirect only.
+RETIRED = ["ap-recovery-audit", "business-license-renewals", "cam-lease-overcharge-recovery", "denial-appeal-management",
+           "freight-invoice-recovery", "manufacturer-warranty-recovery", "marketplace-management", "permit-expediting",
+           "prior-authorization-administration", "provider-enrollment", "retail-deduction-recovery", "start", "started"]
+RETIRED_GUIDES = ["accounts-payable-recovery-audit", "permit-expediting-what-to-outsource",
+                  "provider-enrollment-cost-and-process", "warranty-claim-recovery-outsourcing"]
+GUIDE_FOR_SERVICE = {"rfp-bid-response": "outsource-rfp-response", "lease-abstraction-critical-dates": "lease-abstraction-cost-and-scope",
+                     "sop-process-documentation": "sop-documentation-service", "crm-cleanup": "crm-cleanup-before-migration",
+                     "data-migration-cleanup": "crm-cleanup-before-migration", "ecommerce-catalog-management": "ecommerce-catalog-cleanup"}
+
+TEMPLATE = (ROOT / "ai-work-review" / "index.html").read_text()
+HEADER = TEMPLATE[TEMPLATE.index("<body>"):TEMPLATE.index("<main id=\"main\">")]
+FOOTER = TEMPLATE[TEMPLATE.index("</main>") + len("</main>"):]
+ORG = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Good Remedy", "url": f"{SITE}/",
+       "email": "hello@grmove.com", "telephone": "+19175545582"}
+
+
+def head(title, description, path, ld):
+    url = SITE + path
+    graph = {"@context": "https://schema.org", "@graph": [ORG, *ld]}
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{e(title)}</title>
+  <meta name="description" content="{e(description)}">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#071720">
+  <link rel="canonical" href="{url}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Good Remedy">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="{url}">
+  <meta property="og:title" content="{e(title)}">
+  <meta property="og:description" content="{e(description)}">
+  <meta property="og:image" content="{SITE}/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Good Remedy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{e(title)}">
+  <meta name="twitter:description" content="{e(description)}">
+  <meta name="twitter:image" content="{SITE}/assets/og-card.png">
+  <link rel="icon" href="/assets/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/assets/operations.css">
+  <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False, separators=(",", ":"))}</script>
+</head>
+"""
+
+
+def page(path, title, description, ld, main):
+    out = ROOT / path.strip("/") / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(head(title, description, path, ld) + HEADER + '<main id="main">\n' + main + "\n</main>" + FOOTER)
+    return path
+
+
+def redirect(path, target):
+    out = ROOT / path.strip("/") / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={target}">'
+                   f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex,follow"><title>Good Remedy</title>'
+                   f"<script>location.replace('{target}');</script></head><body><p><a href=\"{target}\">Go to Good Remedy</a></p></body></html>\n")
+
+
+def blocks(items):
+    parts = []
+    for b in items:
+        if "p" in b:
+            parts.append(f"<p>{e(b['p'])}</p>")
+        elif "ul" in b:
+            parts.append('<ul class="plain-list">' + "".join(f"<li>{e(x)}</li>" for x in b["ul"]) + "</ul>")
+    faqs = [b for b in items if "q" in b]
+    if faqs:
+        parts.append('<div class="faq-list">' + "".join(
+            f"<details><summary>{e(b['q'])}</summary><p>{e(b['a'])}</p></details>" for b in faqs) + "</div>")
+    return "".join(parts)
+
+
+def hero(crumbs, eyebrow, h1, lede, actions):
+    crumb = '<a href="/">Good Remedy</a>' + "".join(
+        f"<span>/</span>" + (f'<a href="{href}">{e(name)}</a>' if href else f"<span>{e(name)}</span>") for name, href in crumbs)
+    return f"""<section class="service-hero">
+  <div class="shell">
+    <div class="breadcrumb">{crumb}</div>
+    <p class="eyebrow">{e(eyebrow)}</p>
+    <h1>{e(h1)}</h1>
+    <p class="service-lede">{e(lede)}</p>
+    <div class="hero-actions">{actions}</div>
+  </div>
+</section>"""
+
+
+def ask(name, label="Ask about this service"):
+    from urllib.parse import quote
+    return f'<a class="button button-primary" href="/?interest=service&amp;work={quote(name)}#contact">{e(label)}</a>'
+
+
+def footer_cta(eyebrow, h2, p, action):
+    return f"""<section class="service-footer-cta">
+  <div class="shell"><p class="eyebrow">{e(eyebrow)}</p><h2>{e(h2)}</h2><p>{e(p)}</p>{action}</div>
+</section>"""
+
+
+def service_page(slug):
+    s = C["services"][slug]
+    name, group, line = SERVICES[slug]
+    sections = "".join(
+        f'<section class="content-block"><p class="eyebrow dark-eyebrow">{e(sec["heading"])}</p>{blocks(sec["blocks"])}</section>'
+        for sec in s["sections"])
+    note = SERVICE_NOTES.get(slug)
+    guide = GUIDE_FOR_SERVICE.get(slug)
+    related = [o for o in SERVICES if SERVICES[o][1] == group and o != slug]
+    aside = (f'<aside class="service-aside"><h2>How it starts</h2><p>Send a sample of the actual work. We confirm the scope, '
+             f'the result, the boundary and the price in writing before anything begins.</p>'
+             + (f"<p>{e(note)}</p>" if note else "")
+             + '<p>Every engagement runs on the same discipline as Good Remedy\'s AI operations work: your records, named '
+               'decision owners, and a result you can inspect.</p>'
+             + "<h2>Related</h2><p>" + "<br>".join(f'<a href="/business-services/{o}/">{e(SERVICES[o][0])}</a>' for o in related)
+             + (f'<br><a href="/business-services/guides/{guide}/">Guide: {e(C["service_guides"][guide]["h1"])}</a>' if guide else "")
+             + '<br><a href="/business-services/">All business services</a></p></aside>')
+    main = (hero([("Business services", "/business-services/"), (name, None)], f"Business service · {group}", s["h1"],
+                 s["answer"], ask(name) + '<a class="button button-quiet" href="/business-services/">All business services</a>')
+            + f'\n<section class="section section-white">\n  <div class="shell service-layout">\n    {aside}\n    <div>{sections}</div>\n  </div>\n</section>\n'
+            + footer_cta("Business service", "Start with the actual work.",
+                         "Send the backlog, document set, queue or current process. We will confirm whether the scope fits before anything moves.",
+                         ask(name, f"Ask about {name.lower()}")))
+    ld = [{"@type": "Service", "name": s["h1"], "serviceType": name, "description": s["answer"],
+           "provider": {"@id": f"{SITE}/#organization"}, "areaServed": "US", "url": f"{SITE}/business-services/{slug}/"}]
+    desc = s["meta_description"] or s["answer"]
+    return page(f"/business-services/{slug}/", f"{s['h1']} | Good Remedy", desc, ld, main)
+
+
+def article_page(path, data, crumbs, kind):
+    sections = "".join(
+        f'<section class="content-block"><h2>{e(sec["heading"])}</h2>{blocks(sec["blocks"])}</section>' for sec in data["sections"])
+    main = (hero(crumbs, data["eyebrow"], data["h1"], data["answer"],
+                 '<a class="button button-primary" href="/#contact">Start a conversation</a>')
+            + f'\n<section class="section section-white">\n  <div class="shell service-layout">\n'
+              f'    <aside class="service-aside"><h2>{e(kind)}</h2><p>Published by Good Remedy. Reviewed {REVIEWED}.</p>'
+              f'<p>General guidance, not legal, financial or other professional advice. Examples are illustrative.</p>'
+              f'<p><a href="{crumbs[0][1]}">More {e(crumbs[0][0].lower())}</a></p></aside>\n    <div>{sections}</div>\n  </div>\n</section>\n'
+            + footer_cta(kind, "Bring one piece of work.", "Tell us what needs to happen and where it gets stuck. We will say whether there is a useful first step.",
+                         '<a class="button button-primary" href="/#contact">Start a conversation</a>'))
+    ld = [{"@type": "Article", "headline": data["h1"], "description": data["answer"], "author": {"@id": f"{SITE}/#organization"},
+           "publisher": {"@id": f"{SITE}/#organization"}, "mainEntityOfPage": SITE + path}]
+    return page(path, f"{data['h1']} | Good Remedy", data["meta_description"] or data["answer"], ld, main)
+
+
+def card(num, title, sub, text, href, link):
+    return (f'<article class="offer-card"><span class="offer-number">{num:02d}</span><h3>{e(title)}</h3>'
+            + (f'<p class="offer-price">{e(sub)}</p>' if sub else "")
+            + f'<p>{e(text)}</p><a href="{href}">{e(link)} <span aria-hidden="true">&rarr;</span></a></article>')
+
+
+def services_hub():
+    groups = {}
+    for slug, (name, group, line) in SERVICES.items():
+        groups.setdefault(group, []).append((slug, name, line))
+    body = ""
+    n = 0
+    for group, items in groups.items():
+        cards = ""
+        for slug, name, line in items:
+            n += 1
+            cards += card(n, name, None, line, f"/business-services/{slug}/", "See the service")
+        body += f'<section class="content-block"><p class="eyebrow dark-eyebrow">{e(group)}</p></section><div class="offer-grid" style="margin-bottom:64px">{cards}</div>'
+    ops = "".join(f"<li>{e(name)}" + (f' (<a href="/business-services/guides/{g}/">guide</a>)' if g else "") + "</li>"
+                  for name, _, g in OPERATIONS)
+    main = (hero([("Business services", None)], "Business services", "Defined business work, finished.",
+                 "Alongside its AI operations work, Good Remedy takes on bounded business work that a team needs finished but "
+                 "lacks the capacity to carry: winning work, documents and records, and data cleanup. Each service has a defined "
+                 "result, a stated boundary, and a person at Good Remedy who answers for it.",
+                 '<a class="button button-primary" href="/?interest=service#contact">Describe the work</a>'
+                 '<a class="button button-quiet" href="/business-services/guides/">Buyer guides</a>')
+            + f'\n<section class="section entry-section">\n  <div class="shell">\n{body}\n'
+              '<section class="content-block"><p class="eyebrow dark-eyebrow">Recurring work, run as an operation</p>'
+              '<h2>Some work is a queue, not a project.</h2><p>Good Remedy carries recurring queue work only as a managed '
+              'operation: scoped through a pilot, run in your systems with your approval rules, and judged on an observed result. '
+              f'Examples:</p><ul class="plain-list">{ops}</ul><p><a href="/transformation-implementation/">How a managed pilot works</a></p></section>'
+              '<section class="content-block"><p class="eyebrow dark-eyebrow">How every service starts</p><p>Send a sample of the '
+              'actual work. Scope, result, boundary and price are agreed in writing before anything begins. We do not invent facts, '
+              'claims or credentials to make work look complete, and we say plainly when a job is not a fit.</p></section>'
+              "\n  </div>\n</section>\n"
+            + footer_cta("Business services", "Bring the work you need finished.",
+                         "Describe the backlog, document set or process. We will tell you what we can deliver, in what time and at what price.",
+                         '<a class="button button-primary" href="/?interest=service#contact">Describe the work</a>'))
+    ld = [{"@type": "CollectionPage", "name": "Business services", "url": f"{SITE}/business-services/"}]
+    return page("/business-services/", "Business Services: Defined Business Work, Finished | Good Remedy",
+                "Good Remedy takes on bounded business work: B2B appointment setting, RFP responses, contract and lease abstraction, "
+                "SOP documentation, CRM and vendor data cleanup, and data migration.", ld, main)
+
+
+def guides_hub(path, title, eyebrow, h1, lede, items, base):
+    cards = "".join(card(i + 1, g["h1"], g["eyebrow"], g["answer"][:220].rsplit(" ", 1)[0] + "…", f"{base}{slug}/", "Read the guide")
+                     for i, (slug, g) in enumerate(items))
+    main = (hero([(title, None)], eyebrow, h1, lede, '<a class="button button-primary" href="/#contact">Start a conversation</a>')
+            + f'\n<section class="section entry-section">\n  <div class="shell"><div class="offer-grid">{cards}</div></div>\n</section>')
+    ld = [{"@type": "CollectionPage", "name": title, "url": SITE + path}]
+    return page(path, f"{title} | Good Remedy", lede, ld, main)
+
+
+def main():
+    built = [services_hub()]
+    built += [service_page(s) for s in SERVICES]
+    for _, slug, _ in OPERATIONS:
+        redirect(f"/business-services/{slug}/", "/business-services/")
+    for slug in RETIRED:
+        redirect(f"/business-services/{slug}/", "/business-services/")
+    sg = C["service_guides"]
+    built.append(guides_hub("/business-services/guides/", "Business service guides", "Buyer guides",
+                            "What to outsource, and what to keep.",
+                            "Practical guides for operators deciding whether to hand off document, record and queue work, and what a useful result looks like.",
+                            list(sg.items()), "/business-services/guides/"))
+    built += [article_page(f"/business-services/guides/{k}/", v, [("Business service guides", "/business-services/guides/"), (v["eyebrow"], None)], "Buyer guide")
+              for k, v in sg.items()]
+    for slug in RETIRED_GUIDES:
+        redirect(f"/business-services/guides/{slug}/", "/business-services/guides/")
+    ag = C["ai_guides"]
+    built.append(guides_hub("/guides/", "Practical AI guides", "Practical guides", "Making AI work in the operation.",
+                            "Guides for business owners, operators and implementation partners on scoping, connecting and repairing AI-assisted work.",
+                            list(ag.items()), "/guides/"))
+    built += [article_page(f"/guides/{k}/", v, [("Practical AI guides", "/guides/"), (v["eyebrow"], None)], "Practical guide")
+              for k, v in ag.items()]
+    (ROOT / "tools" / "built_pages.txt").write_text("\n".join(built) + "\n")
+    sitemap(built)
+    print(len(built), "pages;", len(OPERATIONS) + len(RETIRED) + len(RETIRED_GUIDES), "redirects")
+
+
+def sitemap(built, today="2026-12-10"):
+    """Keep the corporate entries, replace the acquisition entries with the pages just built."""
+    import re
+    path = ROOT / "sitemap.xml"
+    entries = re.findall(r"  <url>.*?</url>", path.read_text())
+    keep = [u for u in entries if not re.search(r"<loc>https://grmove.com/(business-services|guides)/", u)]
+    keep = [re.sub(r"(<loc>https://grmove.com/</loc><lastmod>)[^<]+", r"\g<1>" + today, u) for u in keep]
+    new = [f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq>"
+           f"<priority>{'0.8' if p.count('/') <= 3 else '0.7'}</priority></url>" for p in built]
+    path.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                    + "\n".join(keep + new) + "\n</urlset>\n")
+
+
+if __name__ == "__main__":
+    main()
